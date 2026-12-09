@@ -1,0 +1,1456 @@
+fileFormatVersion: 2
+guid: df3759251a95e274c8737ce4c7b64090
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7308677844569025594
+    second: Checkpoint_Novo_0
+  - first:
+      213: -5383679210680865781
+    second: Checkpoint_Novo_1
+  - first:
+      213: -6204196951300592803
+    second: Checkpoint_Novo_2
+  - first:
+      213: -1888624760761949290
+    second: Checkpoint_Novo_3
+  - first:
+      213: -9192914031316316578
+    second: Checkpoint_Novo_4
+  - first:
+      213: 283093391946121506
+    second: Checkpoint_Novo_5
+  - first:
+      213: -3042645892923344882
+    second: Checkpoint_Novo_6
+  - first:
+      213: -926659863607890455
+    second: Checkpoint_Novo_7
+  - first:
+      213: 4370941501450665935
+    second: Checkpoint_Novo_8
+  - first:
+      213: 7213642008070749022
+    second: Checkpoint_Novo_9
+  - first:
+      213: 6737372911299623282
+    second: Checkpoint_Novo_10
+  - first:
+      213: 4823903658614631028
+    second: Checkpoint_Novo_11
+  - first:
+      213: 5420400539075327517
+    second: Checkpoint_Novo_12
+  - first:
+      213: -4192801756047425016
+    second: Checkpoint_Novo_13
+  - first:
+      213: 8388546911764352072
+    second: Checkpoint_Novo_14
+  - first:
+      213: -2835922333367406278
+    second: Checkpoint_Novo_15
+  - first:
+      213: -4153949856852127729
+    second: Checkpoint_Novo_16
+  - first:
+      213: 5365153336470255279
+    second: Checkpoint_Novo_17
+  - first:
+      213: 5444376472798716214
+    second: Checkpoint_Novo_18
+  - first:
+      213: -2106985111069038926
+    second: Checkpoint_Novo_19
+  - first:
+      213: -202736309255155336
+    second: Checkpoint_Novo_20
+  - first:
+      213: 368179552551160571
+    second: Checkpoint_Novo_21
+  - first:
+      213: 457095766364491578
+    second: Checkpoint_Novo_22
+  - first:
+      213: 3052289204331058147
+    second: Checkpoint_Novo_23
+  - first:
+      213: -1686486578834081834
+    second: Checkpoint_Novo_24
+  - first:
+      213: 3643237163077111589
+    second: Checkpoint_Novo_25
+  - first:
+      213: -6629652656443356497
+    second: Checkpoint_Novo_26
+  - first:
+      213: -8394853814976142941
+    second: Checkpoint_Novo_27
+  - first:
+      213: -8981232033037181574
+    second: Checkpoint_Novo_28
+  - first:
+      213: 770242950569915717
+    second: Checkpoint_Novo_29
+  - first:
+      213: 2990927572874661546
+    second: Checkpoint_Novo_30
+  - first:
+      213: -2153309693587714616
+    second: Checkpoint_Novo_31
+  - first:
+      213: -4523977914137524404
+    second: Checkpoint_Novo_32
+  - first:
+      213: -7269283631003078015
+    second: Checkpoint_Novo_33
+  - first:
+      213: 1059024005161767614
+    second: Checkpoint_Novo_34
+  - first:
+      213: -7706660812359091799
+    second: Checkpoint_Novo_35
+  - first:
+      213: -5224694055442858599
+    second: Checkpoint_Novo_36
+  - first:
+      213: -6022658792867146954
+    second: Checkpoint_Novo_37
+  - first:
+      213: -2316039035805474781
+    second: Checkpoint_Novo_38
+  - first:
+      213: 7463886654775474519
+    second: Checkpoint_Novo_39
+  - first:
+      213: 40396000656425167
+    second: Checkpoint_Novo_40
+  - first:
+      213: 8672115584123578927
+    second: Checkpoint_Novo_41
+  - first:
+      213: -263129354678746492
+    second: Checkpoint_Novo_42
+  - first:
+      213: 6294679156224145537
+    second: Checkpoint_Novo_43
+  - first:
+      213: -7072591660386735271
+    second: Checkpoint_Novo_44
+  - first:
+      213: 4531246352476917999
+    second: Checkpoint_Novo_45
+  - first:
+      213: 4166422318011795317
+    second: Checkpoint_Novo_46
+  - first:
+      213: 891000627848819840
+    second: Checkpoint_Novo_47
+  - first:
+      213: -3369330805568156482
+    second: Checkpoint_Novo_48
+  - first:
+      213: 5116287225953439136
+    second: Checkpoint_Novo_49
+  - first:
+      213: -4314078029719578626
+    second: Checkpoint_Novo_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Checkpoint_Novo_0
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 720
+        height: 717
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c312b0393c529a90800000000000000
+      internalID: -7308677844569025594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_1
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 709
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c26b628445945b0800000000000000
+      internalID: -5383679210680865781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_2
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 693
+        width: 39
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5baa297eb346e9a0800000000000000
+      internalID: -6204196951300592803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_3
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 707
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693e6c459c14ac5e0800000000000000
+      internalID: -1888624760761949290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_4
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 691
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ecfa805653c6080800000000000000
+      internalID: -9192914031316316578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_5
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 677
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2218539a0ffbde300800000000000000
+      internalID: 283093391946121506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_6
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 698
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e08b0075ea956c5d0800000000000000
+      internalID: -3042645892923344882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_7
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 683
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed2a0283c7d323f0800000000000000
+      internalID: -926659863607890455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_8
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 691
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcfbaf72324b8ac30800000000000000
+      internalID: 4370941501450665935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_9
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 693
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5b74e3df210c1460800000000000000
+      internalID: 7213642008070749022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_10
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 682
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2797a5977f4ff7d50800000000000000
+      internalID: 6737372911299623282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_11
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 701
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47aae62c1d2f1f240800000000000000
+      internalID: 4823903658614631028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_12
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 693
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d16bbef5291293b40800000000000000
+      internalID: 5420400539075327517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_13
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 677
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 802c82d640d20d5c0800000000000000
+      internalID: -4192801756047425016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_14
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 681
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c0a69c8fa1a6470800000000000000
+      internalID: 8388546911764352072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_15
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 683
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a31f905c9a7c4a8d0800000000000000
+      internalID: -2835922333367406278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 449
+        width: 172
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f005b8f1d943a56c0800000000000000
+      internalID: -4153949856852127729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_17
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 626
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa6bfc1a88ad47a40800000000000000
+      internalID: 5365153336470255279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_18
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 622
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63169a47e8f4e8b40800000000000000
+      internalID: 5444376472798716214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_19
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 564
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b661bb643c72c2e0800000000000000
+      internalID: -2106985111069038926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_20
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 566
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871d5cf966cbf2df0800000000000000
+      internalID: -202736309255155336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_21
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 566
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfacf533a590c1500800000000000000
+      internalID: 368179552551160571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_22
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 546
+        width: 15
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f8d7e7d2ee75600800000000000000
+      internalID: 457095766364491578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_23
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 521
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e399ef0cd8eb5a20800000000000000
+      internalID: 3052289204331058147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_24
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 526
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7712654656898e0800000000000000
+      internalID: -1686486578834081834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_25
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 497
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52f86b9a5e06f8230800000000000000
+      internalID: 3643237163077111589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 180
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa087cc80ebef3a0800000000000000
+      internalID: -6629652656443356497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_27
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 492
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a1a301eeec7f7b80800000000000000
+      internalID: -8394853814976142941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_28
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 402
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d9571fc014c5380800000000000000
+      internalID: -8981232033037181574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_29
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 417
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545f773f1e370ba00800000000000000
+      internalID: 770242950569915717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_30
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 387
+        width: 14
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae8d1ae7c8e18920800000000000000
+      internalID: 2990927572874661546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_31
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 337
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd8c4e0e38ed12e0800000000000000
+      internalID: -2153309693587714616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_32
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 307
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c47ce106e0a9731c0800000000000000
+      internalID: -4523977914137524404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_33
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 313
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182ff7a4d015e1b90800000000000000
+      internalID: -7269283631003078015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_34
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 313
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb25744c8b862be00800000000000000
+      internalID: 1059024005161767614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_35
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 291
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a9b9e2a2d07c0590800000000000000
+      internalID: -7706660812359091799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 88
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99dbb3d20782e77b0800000000000000
+      internalID: -5224694055442858599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_37
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 242
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63355cfbcb73b6ca0800000000000000
+      internalID: -6022658792867146954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_38
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 166
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32060e094c6cbdfd0800000000000000
+      internalID: -2316039035805474781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_39
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 168
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759bbadfd5d059760800000000000000
+      internalID: 7463886654775474519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_40
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 144
+        width: 10
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc00975d2f38f8000800000000000000
+      internalID: 40396000656425167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_41
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 114
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2aa0da4d2b895870800000000000000
+      internalID: 8672115584123578927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_42
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 114
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482456cfe3d295cf0800000000000000
+      internalID: -263129354678746492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_43
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 106
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188bbc987513b5750800000000000000
+      internalID: 6294679156224145537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_44
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 77
+        width: 46
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b22496b5b19dd90800000000000000
+      internalID: -7072591660386735271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_45
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 38
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe0db2dcc8832ee30800000000000000
+      internalID: 4531246352476917999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_46
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 47
+        width: 6
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5774a59060b12d930800000000000000
+      internalID: 4166422318011795317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_47
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 23
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084349da9587d5c00800000000000000
+      internalID: 891000627848819840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_48
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 17
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc445bdb7bbd31d0800000000000000
+      internalID: -3369330805568156482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_49
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 0
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0adc2dfef14b00740800000000000000
+      internalID: 5116287225953439136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkpoint_Novo_50
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 21
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef75f3193e05124c0800000000000000
+      internalID: -4314078029719578626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Checkpoint_Novo_0: -7308677844569025594
+      Checkpoint_Novo_1: -5383679210680865781
+      Checkpoint_Novo_10: 6737372911299623282
+      Checkpoint_Novo_11: 4823903658614631028
+      Checkpoint_Novo_12: 5420400539075327517
+      Checkpoint_Novo_13: -4192801756047425016
+      Checkpoint_Novo_14: 8388546911764352072
+      Checkpoint_Novo_15: -2835922333367406278
+      Checkpoint_Novo_16: -4153949856852127729
+      Checkpoint_Novo_17: 5365153336470255279
+      Checkpoint_Novo_18: 5444376472798716214
+      Checkpoint_Novo_19: -2106985111069038926
+      Checkpoint_Novo_2: -6204196951300592803
+      Checkpoint_Novo_20: -202736309255155336
+      Checkpoint_Novo_21: 368179552551160571
+      Checkpoint_Novo_22: 457095766364491578
+      Checkpoint_Novo_23: 3052289204331058147
+      Checkpoint_Novo_24: -1686486578834081834
+      Checkpoint_Novo_25: 3643237163077111589
+      Checkpoint_Novo_26: -6629652656443356497
+      Checkpoint_Novo_27: -8394853814976142941
+      Checkpoint_Novo_28: -8981232033037181574
+      Checkpoint_Novo_29: 770242950569915717
+      Checkpoint_Novo_3: -1888624760761949290
+      Checkpoint_Novo_30: 2990927572874661546
+      Checkpoint_Novo_31: -2153309693587714616
+      Checkpoint_Novo_32: -4523977914137524404
+      Checkpoint_Novo_33: -7269283631003078015
+      Checkpoint_Novo_34: 1059024005161767614
+      Checkpoint_Novo_35: -7706660812359091799
+      Checkpoint_Novo_36: -5224694055442858599
+      Checkpoint_Novo_37: -6022658792867146954
+      Checkpoint_Novo_38: -2316039035805474781
+      Checkpoint_Novo_39: 7463886654775474519
+      Checkpoint_Novo_4: -9192914031316316578
+      Checkpoint_Novo_40: 40396000656425167
+      Checkpoint_Novo_41: 8672115584123578927
+      Checkpoint_Novo_42: -263129354678746492
+      Checkpoint_Novo_43: 6294679156224145537
+      Checkpoint_Novo_44: -7072591660386735271
+      Checkpoint_Novo_45: 4531246352476917999
+      Checkpoint_Novo_46: 4166422318011795317
+      Checkpoint_Novo_47: 891000627848819840
+      Checkpoint_Novo_48: -3369330805568156482
+      Checkpoint_Novo_49: 5116287225953439136
+      Checkpoint_Novo_5: 283093391946121506
+      Checkpoint_Novo_50: -4314078029719578626
+      Checkpoint_Novo_6: -3042645892923344882
+      Checkpoint_Novo_7: -926659863607890455
+      Checkpoint_Novo_8: 4370941501450665935
+      Checkpoint_Novo_9: 7213642008070749022
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

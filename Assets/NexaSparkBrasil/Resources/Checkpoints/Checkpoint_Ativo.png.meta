@@ -1,0 +1,2444 @@
+fileFormatVersion: 2
+guid: aa0de7bd04ddc9d468483553f93725b8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 93310701349747643
+    second: Posto de Controle Futurista Verde-2_0
+  - first:
+      213: 9157563064139172016
+    second: Posto de Controle Futurista Verde-2_1
+  - first:
+      213: 4353707905120915366
+    second: Posto de Controle Futurista Verde-2_2
+  - first:
+      213: -1834243456056958061
+    second: Posto de Controle Futurista Verde-2_3
+  - first:
+      213: 3105041283019740767
+    second: Posto de Controle Futurista Verde-2_4
+  - first:
+      213: 739521930423844976
+    second: Posto de Controle Futurista Verde-2_5
+  - first:
+      213: 1010998324088278890
+    second: Posto de Controle Futurista Verde-2_6
+  - first:
+      213: -7193134230547559152
+    second: Posto de Controle Futurista Verde-2_7
+  - first:
+      213: -8276580548448311727
+    second: Posto de Controle Futurista Verde-2_8
+  - first:
+      213: 4347684681033575044
+    second: Posto de Controle Futurista Verde-2_9
+  - first:
+      213: 2114555441945686716
+    second: Posto de Controle Futurista Verde-2_10
+  - first:
+      213: -1304851045820014397
+    second: Posto de Controle Futurista Verde-2_11
+  - first:
+      213: 4563013197336721248
+    second: Posto de Controle Futurista Verde-2_12
+  - first:
+      213: -1566027927887149751
+    second: Posto de Controle Futurista Verde-2_13
+  - first:
+      213: -3483218373434457683
+    second: Posto de Controle Futurista Verde-2_14
+  - first:
+      213: -87345771808495805
+    second: Posto de Controle Futurista Verde-2_15
+  - first:
+      213: 6374597300207267685
+    second: Posto de Controle Futurista Verde-2_16
+  - first:
+      213: -7886687000449256895
+    second: Posto de Controle Futurista Verde-2_17
+  - first:
+      213: -1494123204825477608
+    second: Posto de Controle Futurista Verde-2_18
+  - first:
+      213: -4042860637015208142
+    second: Posto de Controle Futurista Verde-2_19
+  - first:
+      213: 6267644085828014324
+    second: Posto de Controle Futurista Verde-2_20
+  - first:
+      213: -8943677954532697427
+    second: Posto de Controle Futurista Verde-2_21
+  - first:
+      213: 6634251944353693134
+    second: Posto de Controle Futurista Verde-2_22
+  - first:
+      213: 5396623178035297501
+    second: Posto de Controle Futurista Verde-2_23
+  - first:
+      213: 7180140169513568226
+    second: Posto de Controle Futurista Verde-2_24
+  - first:
+      213: 7536130871686339063
+    second: Posto de Controle Futurista Verde-2_25
+  - first:
+      213: 3208717529665707716
+    second: Posto de Controle Futurista Verde-2_26
+  - first:
+      213: 120707996434903845
+    second: Posto de Controle Futurista Verde-2_27
+  - first:
+      213: 3311925725244583931
+    second: Posto de Controle Futurista Verde-2_28
+  - first:
+      213: 4264219368439067847
+    second: Posto de Controle Futurista Verde-2_29
+  - first:
+      213: -8063489844561344796
+    second: Posto de Controle Futurista Verde-2_30
+  - first:
+      213: 7298302394859645170
+    second: Posto de Controle Futurista Verde-2_31
+  - first:
+      213: 7062388549924892785
+    second: Posto de Controle Futurista Verde-2_32
+  - first:
+      213: 4238926987932175185
+    second: Posto de Controle Futurista Verde-2_33
+  - first:
+      213: 9222909791692835538
+    second: Posto de Controle Futurista Verde-2_34
+  - first:
+      213: -6109590730971402218
+    second: Posto de Controle Futurista Verde-2_35
+  - first:
+      213: 1326597067730499465
+    second: Posto de Controle Futurista Verde-2_36
+  - first:
+      213: 2700868043651092149
+    second: Posto de Controle Futurista Verde-2_37
+  - first:
+      213: 4291923563258169979
+    second: Posto de Controle Futurista Verde-2_38
+  - first:
+      213: -6206941375499200796
+    second: Posto de Controle Futurista Verde-2_39
+  - first:
+      213: -4221690327735111710
+    second: Posto de Controle Futurista Verde-2_40
+  - first:
+      213: -8038930897489062616
+    second: Posto de Controle Futurista Verde-2_41
+  - first:
+      213: 3016248136484503384
+    second: Posto de Controle Futurista Verde-2_42
+  - first:
+      213: 1810421373866795033
+    second: Posto de Controle Futurista Verde-2_43
+  - first:
+      213: -5059969605181762228
+    second: Posto de Controle Futurista Verde-2_44
+  - first:
+      213: -6703444331434975487
+    second: Posto de Controle Futurista Verde-2_45
+  - first:
+      213: -4992355698077413667
+    second: Posto de Controle Futurista Verde-2_46
+  - first:
+      213: -4072199400665120922
+    second: Posto de Controle Futurista Verde-2_47
+  - first:
+      213: -6298871519327740633
+    second: Posto de Controle Futurista Verde-2_48
+  - first:
+      213: 4168493646906195266
+    second: Posto de Controle Futurista Verde-2_49
+  - first:
+      213: 3720781069146450420
+    second: Posto de Controle Futurista Verde-2_50
+  - first:
+      213: -4247367884356596852
+    second: Posto de Controle Futurista Verde-2_51
+  - first:
+      213: -261537453132140292
+    second: Posto de Controle Futurista Verde-2_52
+  - first:
+      213: 1407797654041536690
+    second: Posto de Controle Futurista Verde-2_53
+  - first:
+      213: 9026863538372972179
+    second: Posto de Controle Futurista Verde-2_54
+  - first:
+      213: -9220792280698108582
+    second: Posto de Controle Futurista Verde-2_55
+  - first:
+      213: -6432971584603426669
+    second: Posto de Controle Futurista Verde-2_56
+  - first:
+      213: 6764307812046546281
+    second: Posto de Controle Futurista Verde-2_57
+  - first:
+      213: -4395394540443959273
+    second: Posto de Controle Futurista Verde-2_58
+  - first:
+      213: 8319697734531820710
+    second: Posto de Controle Futurista Verde-2_59
+  - first:
+      213: 5414760138960176686
+    second: Posto de Controle Futurista Verde-2_60
+  - first:
+      213: 6035144294920141590
+    second: Posto de Controle Futurista Verde-2_61
+  - first:
+      213: -1463763255106484245
+    second: Posto de Controle Futurista Verde-2_62
+  - first:
+      213: -3940125424235132344
+    second: Posto de Controle Futurista Verde-2_63
+  - first:
+      213: -1565237151422831164
+    second: Posto de Controle Futurista Verde-2_64
+  - first:
+      213: -8184723905990598599
+    second: Posto de Controle Futurista Verde-2_65
+  - first:
+      213: 1079958163522622629
+    second: Posto de Controle Futurista Verde-2_66
+  - first:
+      213: -7013734871894842192
+    second: Posto de Controle Futurista Verde-2_67
+  - first:
+      213: 6192156085965648076
+    second: Posto de Controle Futurista Verde-2_68
+  - first:
+      213: 1916560154697446965
+    second: Posto de Controle Futurista Verde-2_69
+  - first:
+      213: -8451352630618752557
+    second: Posto de Controle Futurista Verde-2_70
+  - first:
+      213: 9187451165773645445
+    second: Posto de Controle Futurista Verde-2_71
+  - first:
+      213: -1323723855156384156
+    second: Posto de Controle Futurista Verde-2_72
+  - first:
+      213: -6438609412546587578
+    second: Posto de Controle Futurista Verde-2_73
+  - first:
+      213: -8210353077739130698
+    second: Posto de Controle Futurista Verde-2_74
+  - first:
+      213: -3219994408401407491
+    second: Posto de Controle Futurista Verde-2_75
+  - first:
+      213: 3846497283899201218
+    second: Posto de Controle Futurista Verde-2_76
+  - first:
+      213: 6775327015093365588
+    second: Posto de Controle Futurista Verde-2_77
+  - first:
+      213: -5054055103877121191
+    second: Posto de Controle Futurista Verde-2_78
+  - first:
+      213: 4846434424523619690
+    second: Posto de Controle Futurista Verde-2_79
+  - first:
+      213: -5581023479505728758
+    second: Posto de Controle Futurista Verde-2_80
+  - first:
+      213: -404619737683439058
+    second: Posto de Controle Futurista Verde-2_81
+  - first:
+      213: -3007558376794037883
+    second: Posto de Controle Futurista Verde-2_82
+  - first:
+      213: -7605460110688164673
+    second: Posto de Controle Futurista Verde-2_83
+  - first:
+      213: 2226669360599830888
+    second: Posto de Controle Futurista Verde-2_84
+  - first:
+      213: 3957146124844589011
+    second: Posto de Controle Futurista Verde-2_85
+  - first:
+      213: -4185142057250829755
+    second: Posto de Controle Futurista Verde-2_86
+  - first:
+      213: -5970464939187663798
+    second: Posto de Controle Futurista Verde-2_87
+  - first:
+      213: -4147637449752246474
+    second: Posto de Controle Futurista Verde-2_88
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 123
+        width: 1267
+        height: 1069
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbbb1b7a6918b4100800000000000000
+      internalID: 93310701349747643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_1
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1186
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b8c0468613361f70800000000000000
+      internalID: 9157563064139172016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_2
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 1186
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6afca84d54a7b6c30800000000000000
+      internalID: 4353707905120915366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_3
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 1187
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393e3228b457b86e0800000000000000
+      internalID: -1834243456056958061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_4
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 1168
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f56905f7892571b20800000000000000
+      internalID: 3105041283019740767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_5
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 1176
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070468e074f434a00800000000000000
+      internalID: 739521930423844976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_6
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1174
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f0cc78e99c70e00800000000000000
+      internalID: 1010998324088278890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_7
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 1151
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d8286378adc2c90800000000000000
+      internalID: -7193134230547559152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_8
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 1160
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156a4d6a7dda32d80800000000000000
+      internalID: -8276580548448311727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_9
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 1156
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ae960be24165c30800000000000000
+      internalID: 4347684681033575044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_10
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 1168
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb2ba0798f8685d10800000000000000
+      internalID: 2114555441945686716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_11
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 1159
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0e91123ec34ede0800000000000000
+      internalID: -1304851045820014397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_12
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 1153
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 067bcacb354135f30800000000000000
+      internalID: 4563013197336721248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_13
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1149
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94502f195e9544ae0800000000000000
+      internalID: -1566027927887149751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_14
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 1139
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da14350285f19afc0800000000000000
+      internalID: -3483218373434457683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_15
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 523
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 347e8babb7fa9cef0800000000000000
+      internalID: -87345771808495805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_16
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 542
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56fa401787e177850800000000000000
+      internalID: 6374597300207267685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_17
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 528
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 142f78365fbdc8290800000000000000
+      internalID: -7886687000449256895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_18
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 505
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81e85b58cdec34be0800000000000000
+      internalID: -1494123204825477608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_19
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 520
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23f8c4eabafd4e7c0800000000000000
+      internalID: -4042860637015208142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_20
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 509
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f05b52b6152bf650800000000000000
+      internalID: 6267644085828014324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_21
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 471
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa1696394ca1e380800000000000000
+      internalID: -8943677954532697427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_22
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 479
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd75ad5ef8911c50800000000000000
+      internalID: 6634251944353693134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_23
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 479
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddcfe691038a4ea40800000000000000
+      internalID: 5396623178035297501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_24
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 475
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e78e51317bf4a360800000000000000
+      internalID: 7180140169513568226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_25
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 485
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f918b38917b59860800000000000000
+      internalID: 7536130871686339063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_26
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 416
+        width: 41
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce1b4cb797a78c20800000000000000
+      internalID: 3208717529665707716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_27
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 409
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5233d018847dca100800000000000000
+      internalID: 120707996434903845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_28
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 428
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff6ea756e256fd20800000000000000
+      internalID: 3311925725244583931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_29
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 382
+        width: 33
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4b62c3cec8d2b30800000000000000
+      internalID: 4264219368439067847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_30
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 372
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e683f465bab81090800000000000000
+      internalID: -8063489844561344796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_31
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 325
+        width: 23
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8edfc2c57c84560800000000000000
+      internalID: 7298302394859645170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_32
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 323
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1703f00d7f4a20260800000000000000
+      internalID: 7062388549924892785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_33
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 325
+        width: 45
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b838003a1b3da30800000000000000
+      internalID: 4238926987932175185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_34
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 312
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dac259279b5eff70800000000000000
+      internalID: 9222909791692835538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_35
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 323
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6103e65a99f563ba0800000000000000
+      internalID: -6109590730971402218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_36
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 311
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987b6262105096210800000000000000
+      internalID: 1326597067730499465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_37
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 304
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be07070d296b7520800000000000000
+      internalID: 2700868043651092149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_38
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 256
+        width: 21
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ac12fbdb9ff8b30800000000000000
+      internalID: 4291923563258169979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_39
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 232
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e612bb64b38cd9a0800000000000000
+      internalID: -6206941375499200796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_40
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 204
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef65afa30b8965c0800000000000000
+      internalID: -4221690327735111710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_41
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 167
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8259049d0faff6090800000000000000
+      internalID: -8038930897489062616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 75
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85fb79903bddbd920800000000000000
+      internalID: 3016248136484503384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_43
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 17
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910ea13c5a8ef1910800000000000000
+      internalID: 1810421373866795033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_44
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 64
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c451ed4f37067c9b0800000000000000
+      internalID: -5059969605181762228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_45
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 79
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f563d95e498f2a0800000000000000
+      internalID: -6703444331434975487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_46
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 36
+        width: 85
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddec2b771f697bab0800000000000000
+      internalID: -4992355698077413667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_47
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 62
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ffbc47834ac77c0800000000000000
+      internalID: -4072199400665120922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_48
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 15
+        width: 919
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d15acd9b9e598a0800000000000000
+      internalID: -6298871519327740633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_49
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 96
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24df050e2e679d930800000000000000
+      internalID: 4168493646906195266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_50
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 64
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9e8793baed2a330800000000000000
+      internalID: 3720781069146450420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_51
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 45
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8bc586a9615e05c0800000000000000
+      internalID: -4247367884356596852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_52
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 23
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf039927215de5cf0800000000000000
+      internalID: -261537453132140292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_53
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 63
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b826cce180898310800000000000000
+      internalID: 1407797654041536690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_54
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 66
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e85a0df8cd54d70800000000000000
+      internalID: 9026863538372972179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_55
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 48
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a554359464a290080800000000000000
+      internalID: -9220792280698108582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_56
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 82
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 390f7895d6e79b6a0800000000000000
+      internalID: -6432971584603426669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_57
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 25
+        width: 171
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9652f60cd16afdd50800000000000000
+      internalID: 6764307812046546281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_58
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 76
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 710852904fb6003c0800000000000000
+      internalID: -4395394540443959273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_59
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 82
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac24698201857370800000000000000
+      internalID: 8319697734531820710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_60
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 64
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e268aa268a7152b40800000000000000
+      internalID: 5414760138960176686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_61
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 66
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61bb0fab2c321c350800000000000000
+      internalID: 6035144294920141590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_62
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 82
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7cb18231bafabe0800000000000000
+      internalID: -1463763255106484245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_63
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 68
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84acaf56dccd159c0800000000000000
+      internalID: -3940125424235132344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_64
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 62
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5a2309a19274ae0800000000000000
+      internalID: -1565237151422831164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_65
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 92
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93068c6d8f40a6e80800000000000000
+      internalID: -8184723905990598599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_66
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 31
+        width: 85
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a49c055a38ccfe00800000000000000
+      internalID: 1079958163522622629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_67
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 52
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b420fb5b453aae90800000000000000
+      internalID: -7013734871894842192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_68
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 29
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc071c91725fee550800000000000000
+      internalID: 6192156085965648076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_69
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 51
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536b86b6e4df89a10800000000000000
+      internalID: 1916560154697446965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_70
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 64
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9f7644f83c6ba80800000000000000
+      internalID: -8451352630618752557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_71
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 62
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586cf277822608f70800000000000000
+      internalID: 9187451165773645445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_72
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 41
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e61b8ca2031ade0800000000000000
+      internalID: -1323723855156384156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_73
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 37
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6449cad3ad675a6a0800000000000000
+      internalID: -6438609412546587578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_74
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 48
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0f2d84067fe0e80800000000000000
+      internalID: -8210353077739130698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_75
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 29
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df17d7455284053d0800000000000000
+      internalID: -3219994408401407491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_76
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 64
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c6115c66e0816530800000000000000
+      internalID: 3846497283899201218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_77
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 46
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b6fb3e50cc60e50800000000000000
+      internalID: 6775327015093365588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_78
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 23
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b772a19a36cd9b0800000000000000
+      internalID: -5054055103877121191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_79
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 65
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d74fc7e6ef14340800000000000000
+      internalID: 4846434424523619690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_80
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 62
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b42f407b83c82b0800000000000000
+      internalID: -5581023479505728758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_81
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 64
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22544a0e70826af0800000000000000
+      internalID: -404619737683439058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_82
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 31
+        width: 67
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 581e0fd47910346d0800000000000000
+      internalID: -3007558376794037883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_83
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 25
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb46705235af37690800000000000000
+      internalID: -7605460110688164673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_84
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 48
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8619cce6cf7b6ee10800000000000000
+      internalID: 2226669360599830888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_85
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 66
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dfdca74f6b9ae630800000000000000
+      internalID: 3957146124844589011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_86
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 52
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a440709736be5c0800000000000000
+      internalID: -4185142057250829755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_87
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 60
+        width: 69
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c8bcb45c5a42da0800000000000000
+      internalID: -5970464939187663798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Posto de Controle Futurista Verde-2_88
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 50
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637096ee6b1a076c0800000000000000
+      internalID: -4147637449752246474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Posto de Controle Futurista Verde-2_0: 93310701349747643
+      Posto de Controle Futurista Verde-2_1: 9157563064139172016
+      Posto de Controle Futurista Verde-2_10: 2114555441945686716
+      Posto de Controle Futurista Verde-2_11: -1304851045820014397
+      Posto de Controle Futurista Verde-2_12: 4563013197336721248
+      Posto de Controle Futurista Verde-2_13: -1566027927887149751
+      Posto de Controle Futurista Verde-2_14: -3483218373434457683
+      Posto de Controle Futurista Verde-2_15: -87345771808495805
+      Posto de Controle Futurista Verde-2_16: 6374597300207267685
+      Posto de Controle Futurista Verde-2_17: -7886687000449256895
+      Posto de Controle Futurista Verde-2_18: -1494123204825477608
+      Posto de Controle Futurista Verde-2_19: -4042860637015208142
+      Posto de Controle Futurista Verde-2_2: 4353707905120915366
+      Posto de Controle Futurista Verde-2_20: 6267644085828014324
+      Posto de Controle Futurista Verde-2_21: -8943677954532697427
+      Posto de Controle Futurista Verde-2_22: 6634251944353693134
+      Posto de Controle Futurista Verde-2_23: 5396623178035297501
+      Posto de Controle Futurista Verde-2_24: 7180140169513568226
+      Posto de Controle Futurista Verde-2_25: 7536130871686339063
+      Posto de Controle Futurista Verde-2_26: 3208717529665707716
+      Posto de Controle Futurista Verde-2_27: 120707996434903845
+      Posto de Controle Futurista Verde-2_28: 3311925725244583931
+      Posto de Controle Futurista Verde-2_29: 4264219368439067847
+      Posto de Controle Futurista Verde-2_3: -1834243456056958061
+      Posto de Controle Futurista Verde-2_30: -8063489844561344796
+      Posto de Controle Futurista Verde-2_31: 7298302394859645170
+      Posto de Controle Futurista Verde-2_32: 7062388549924892785
+      Posto de Controle Futurista Verde-2_33: 4238926987932175185
+      Posto de Controle Futurista Verde-2_34: 9222909791692835538
+      Posto de Controle Futurista Verde-2_35: -6109590730971402218
+      Posto de Controle Futurista Verde-2_36: 1326597067730499465
+      Posto de Controle Futurista Verde-2_37: 2700868043651092149
+      Posto de Controle Futurista Verde-2_38: 4291923563258169979
+      Posto de Controle Futurista Verde-2_39: -6206941375499200796
+      Posto de Controle Futurista Verde-2_4: 3105041283019740767
+      Posto de Controle Futurista Verde-2_40: -4221690327735111710
+      Posto de Controle Futurista Verde-2_41: -8038930897489062616
+      Posto de Controle Futurista Verde-2_42: 3016248136484503384
+      Posto de Controle Futurista Verde-2_43: 1810421373866795033
+      Posto de Controle Futurista Verde-2_44: -5059969605181762228
+      Posto de Controle Futurista Verde-2_45: -6703444331434975487
+      Posto de Controle Futurista Verde-2_46: -4992355698077413667
+      Posto de Controle Futurista Verde-2_47: -4072199400665120922
+      Posto de Controle Futurista Verde-2_48: -6298871519327740633
+      Posto de Controle Futurista Verde-2_49: 4168493646906195266
+      Posto de Controle Futurista Verde-2_5: 739521930423844976
+      Posto de Controle Futurista Verde-2_50: 3720781069146450420
+      Posto de Controle Futurista Verde-2_51: -4247367884356596852
+      Posto de Controle Futurista Verde-2_52: -261537453132140292
+      Posto de Controle Futurista Verde-2_53: 1407797654041536690
+      Posto de Controle Futurista Verde-2_54: 9026863538372972179
+      Posto de Controle Futurista Verde-2_55: -9220792280698108582
+      Posto de Controle Futurista Verde-2_56: -6432971584603426669
+      Posto de Controle Futurista Verde-2_57: 6764307812046546281
+      Posto de Controle Futurista Verde-2_58: -4395394540443959273
+      Posto de Controle Futurista Verde-2_59: 8319697734531820710
+      Posto de Controle Futurista Verde-2_6: 1010998324088278890
+      Posto de Controle Futurista Verde-2_60: 5414760138960176686
+      Posto de Controle Futurista Verde-2_61: 6035144294920141590
+      Posto de Controle Futurista Verde-2_62: -1463763255106484245
+      Posto de Controle Futurista Verde-2_63: -3940125424235132344
+      Posto de Controle Futurista Verde-2_64: -1565237151422831164
+      Posto de Controle Futurista Verde-2_65: -8184723905990598599
+      Posto de Controle Futurista Verde-2_66: 1079958163522622629
+      Posto de Controle Futurista Verde-2_67: -7013734871894842192
+      Posto de Controle Futurista Verde-2_68: 6192156085965648076
+      Posto de Controle Futurista Verde-2_69: 1916560154697446965
+      Posto de Controle Futurista Verde-2_7: -7193134230547559152
+      Posto de Controle Futurista Verde-2_70: -8451352630618752557
+      Posto de Controle Futurista Verde-2_71: 9187451165773645445
+      Posto de Controle Futurista Verde-2_72: -1323723855156384156
+      Posto de Controle Futurista Verde-2_73: -6438609412546587578
+      Posto de Controle Futurista Verde-2_74: -8210353077739130698
+      Posto de Controle Futurista Verde-2_75: -3219994408401407491
+      Posto de Controle Futurista Verde-2_76: 3846497283899201218
+      Posto de Controle Futurista Verde-2_77: 6775327015093365588
+      Posto de Controle Futurista Verde-2_78: -5054055103877121191
+      Posto de Controle Futurista Verde-2_79: 4846434424523619690
+      Posto de Controle Futurista Verde-2_8: -8276580548448311727
+      Posto de Controle Futurista Verde-2_80: -5581023479505728758
+      Posto de Controle Futurista Verde-2_81: -404619737683439058
+      Posto de Controle Futurista Verde-2_82: -3007558376794037883
+      Posto de Controle Futurista Verde-2_83: -7605460110688164673
+      Posto de Controle Futurista Verde-2_84: 2226669360599830888
+      Posto de Controle Futurista Verde-2_85: 3957146124844589011
+      Posto de Controle Futurista Verde-2_86: -4185142057250829755
+      Posto de Controle Futurista Verde-2_87: -5970464939187663798
+      Posto de Controle Futurista Verde-2_88: -4147637449752246474
+      Posto de Controle Futurista Verde-2_9: 4347684681033575044
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

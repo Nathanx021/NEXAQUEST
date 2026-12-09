@@ -1,0 +1,1274 @@
+fileFormatVersion: 2
+guid: 8b261bddd63444f4891f1f2633437083
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3912399129095727682
+    second: Cristal_Cinza_0
+  - first:
+      213: -3161478557200976441
+    second: Cristal_Cinza_1
+  - first:
+      213: -602418404846552132
+    second: Cristal_Cinza_2
+  - first:
+      213: 2151518197165172688
+    second: Cristal_Cinza_3
+  - first:
+      213: -4630772969663119271
+    second: Cristal_Cinza_4
+  - first:
+      213: -3046319212137411925
+    second: Cristal_Cinza_5
+  - first:
+      213: 1555352981303287309
+    second: Cristal_Cinza_6
+  - first:
+      213: 4948775836772959821
+    second: Cristal_Cinza_7
+  - first:
+      213: -3337886855285670245
+    second: Cristal_Cinza_8
+  - first:
+      213: -4749123840897088682
+    second: Cristal_Cinza_9
+  - first:
+      213: -2063325204976025670
+    second: Cristal_Cinza_10
+  - first:
+      213: 1864555100674486960
+    second: Cristal_Cinza_11
+  - first:
+      213: -4219761332730350033
+    second: Cristal_Cinza_12
+  - first:
+      213: 269132517133933223
+    second: Cristal_Cinza_13
+  - first:
+      213: 7835308233368863542
+    second: Cristal_Cinza_14
+  - first:
+      213: -497712621869517102
+    second: Cristal_Cinza_15
+  - first:
+      213: 6201524169278456456
+    second: Cristal_Cinza_16
+  - first:
+      213: 1301785833498946801
+    second: Cristal_Cinza_17
+  - first:
+      213: -1179798328065714888
+    second: Cristal_Cinza_18
+  - first:
+      213: -8957150342406961362
+    second: Cristal_Cinza_19
+  - first:
+      213: -3904911357468560506
+    second: Cristal_Cinza_20
+  - first:
+      213: -2245106765760828797
+    second: Cristal_Cinza_21
+  - first:
+      213: 6030682324759827524
+    second: Cristal_Cinza_22
+  - first:
+      213: 3265272946407858276
+    second: Cristal_Cinza_23
+  - first:
+      213: -3870610055417683874
+    second: Cristal_Cinza_24
+  - first:
+      213: -1874397884008432009
+    second: Cristal_Cinza_25
+  - first:
+      213: 7274012064048874447
+    second: Cristal_Cinza_26
+  - first:
+      213: 1388504109510779545
+    second: Cristal_Cinza_27
+  - first:
+      213: -1068404403532230967
+    second: Cristal_Cinza_28
+  - first:
+      213: -7233980081171000863
+    second: Cristal_Cinza_29
+  - first:
+      213: 1958127743030509959
+    second: Cristal_Cinza_30
+  - first:
+      213: 1973256892583034638
+    second: Cristal_Cinza_31
+  - first:
+      213: 452866503445621126
+    second: Cristal_Cinza_32
+  - first:
+      213: 8140853619142195094
+    second: Cristal_Cinza_33
+  - first:
+      213: 7622268239891768240
+    second: Cristal_Cinza_34
+  - first:
+      213: -3501013044801869513
+    second: Cristal_Cinza_35
+  - first:
+      213: 8731785335557364175
+    second: Cristal_Cinza_36
+  - first:
+      213: -4083249331086483548
+    second: Cristal_Cinza_37
+  - first:
+      213: 3888686298424002688
+    second: Cristal_Cinza_38
+  - first:
+      213: -2571328098612841807
+    second: Cristal_Cinza_39
+  - first:
+      213: -3449945225996072826
+    second: Cristal_Cinza_40
+  - first:
+      213: -7447872396570005006
+    second: Cristal_Cinza_41
+  - first:
+      213: -8860658778797743571
+    second: Cristal_Cinza_42
+  - first:
+      213: 9183230726525381911
+    second: Cristal_Cinza_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cristal_Cinza_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 520
+        height: 715
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a6c457742ab4630800000000000000
+      internalID: 3912399129095727682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_1
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 655
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c57501a00c2024d0800000000000000
+      internalID: -3161478557200976441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_2
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 679
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbbb6fc07a7c3a7f0800000000000000
+      internalID: -602418404846552132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_3
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 691
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d7a1dda66abbdd10800000000000000
+      internalID: 2151518197165172688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_4
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 691
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 950cfbbd4803cbfb0800000000000000
+      internalID: -4630772969663119271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_5
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 664
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa0a1011dc49b5d0800000000000000
+      internalID: -3046319212137411925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_6
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 648
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e5deebb49b59510800000000000000
+      internalID: 1555352981303287309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_7
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 675
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4683ef57659da440800000000000000
+      internalID: 4948775836772959821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_8
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 673
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e704a07917da1d0800000000000000
+      internalID: -3337886855285670245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_9
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 673
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6538df45709b71eb0800000000000000
+      internalID: -4749123840897088682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_10
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 673
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf3b4578a89d53e0800000000000000
+      internalID: -2063325204976025670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_11
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 675
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b278d73cfa30e910800000000000000
+      internalID: 1864555100674486960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_12
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 608
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f26bda5dc656075c0800000000000000
+      internalID: -4219761332730350033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_13
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 629
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa564139962cb300800000000000000
+      internalID: 269132517133933223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_14
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 631
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63305a3335b9cbc60800000000000000
+      internalID: 7835308233368863542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_15
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 584
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d63d35e105c719f0800000000000000
+      internalID: -497712621869517102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_16
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 540
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88287d7ff5d301650800000000000000
+      internalID: 6201524169278456456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_17
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 557
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc2753815fd01210800000000000000
+      internalID: 1301785833498946801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_18
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 490
+        width: 41
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8351b05eba380afe0800000000000000
+      internalID: -1179798328065714888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_19
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 431
+        width: 33
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e278019783fc1b380800000000000000
+      internalID: -8957150342406961362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_20
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 401
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683b2ba3fc7fec9c0800000000000000
+      internalID: -3904911357468560506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_21
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 304
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38aeff7aa47c7d0e0800000000000000
+      internalID: -2245106765760828797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_22
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 297
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44459885f9941b350800000000000000
+      internalID: 6030682324759827524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_23
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 295
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4606551d174905d20800000000000000
+      internalID: 3265272946407858276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_24
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 264
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5026c679a4d84ac0800000000000000
+      internalID: -3870610055417683874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_25
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 276
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77efee33e0dccf5e0800000000000000
+      internalID: -1874397884008432009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_26
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 266
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc30a81de6b72f460800000000000000
+      internalID: 7274012064048874447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_27
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 218
+        width: 92
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9926f888125f44310800000000000000
+      internalID: 1388504109510779545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_28
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 200
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce8ffa0bd34c21f0800000000000000
+      internalID: -1068404403532230967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_29
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 202
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e11d85817dbb9b90800000000000000
+      internalID: -7233980081171000863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_30
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 144
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781cb24cecaac2b10800000000000000
+      internalID: 1958127743030509959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 14
+        width: 32
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0fb00560ba626b10800000000000000
+      internalID: 1973256892583034638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_32
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 31
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689ac8c7fa7e84600800000000000000
+      internalID: 452866503445621126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_33
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 46
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6977c690c3f1af070800000000000000
+      internalID: 8140853619142195094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_34
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 27
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3ad75649cb7c960800000000000000
+      internalID: 7622268239891768240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_35
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 18
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73963965f27e96fc0800000000000000
+      internalID: -3501013044801869513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_36
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 23
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc99cdcef788d2970800000000000000
+      internalID: 8731785335557364175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_37
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 33
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af1d3b0e526557c0800000000000000
+      internalID: -4083249331086483548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_38
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 23
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088cd74d59367f530800000000000000
+      internalID: 3888686298424002688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_39
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 16
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b27331c7bec05cd0800000000000000
+      internalID: -2571328098612841807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_40
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 31
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68803f578155f10d0800000000000000
+      internalID: -3449945225996072826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_41
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 31
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f1f10e0487d3a890800000000000000
+      internalID: -7447872396570005006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_42
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 19
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2260d559cd980580800000000000000
+      internalID: -8860658778797743571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Cinza_43
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 0
+        width: 45
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d6ff0e0b3617f70800000000000000
+      internalID: 9183230726525381911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cristal_Cinza_0: 3912399129095727682
+      Cristal_Cinza_1: -3161478557200976441
+      Cristal_Cinza_10: -2063325204976025670
+      Cristal_Cinza_11: 1864555100674486960
+      Cristal_Cinza_12: -4219761332730350033
+      Cristal_Cinza_13: 269132517133933223
+      Cristal_Cinza_14: 7835308233368863542
+      Cristal_Cinza_15: -497712621869517102
+      Cristal_Cinza_16: 6201524169278456456
+      Cristal_Cinza_17: 1301785833498946801
+      Cristal_Cinza_18: -1179798328065714888
+      Cristal_Cinza_19: -8957150342406961362
+      Cristal_Cinza_2: -602418404846552132
+      Cristal_Cinza_20: -3904911357468560506
+      Cristal_Cinza_21: -2245106765760828797
+      Cristal_Cinza_22: 6030682324759827524
+      Cristal_Cinza_23: 3265272946407858276
+      Cristal_Cinza_24: -3870610055417683874
+      Cristal_Cinza_25: -1874397884008432009
+      Cristal_Cinza_26: 7274012064048874447
+      Cristal_Cinza_27: 1388504109510779545
+      Cristal_Cinza_28: -1068404403532230967
+      Cristal_Cinza_29: -7233980081171000863
+      Cristal_Cinza_3: 2151518197165172688
+      Cristal_Cinza_30: 1958127743030509959
+      Cristal_Cinza_31: 1973256892583034638
+      Cristal_Cinza_32: 452866503445621126
+      Cristal_Cinza_33: 8140853619142195094
+      Cristal_Cinza_34: 7622268239891768240
+      Cristal_Cinza_35: -3501013044801869513
+      Cristal_Cinza_36: 8731785335557364175
+      Cristal_Cinza_37: -4083249331086483548
+      Cristal_Cinza_38: 3888686298424002688
+      Cristal_Cinza_39: -2571328098612841807
+      Cristal_Cinza_4: -4630772969663119271
+      Cristal_Cinza_40: -3449945225996072826
+      Cristal_Cinza_41: -7447872396570005006
+      Cristal_Cinza_42: -8860658778797743571
+      Cristal_Cinza_43: 9183230726525381911
+      Cristal_Cinza_5: -3046319212137411925
+      Cristal_Cinza_6: 1555352981303287309
+      Cristal_Cinza_7: 4948775836772959821
+      Cristal_Cinza_8: -3337886855285670245
+      Cristal_Cinza_9: -4749123840897088682
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

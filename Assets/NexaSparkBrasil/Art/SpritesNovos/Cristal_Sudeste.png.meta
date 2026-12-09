@@ -1,0 +1,1274 @@
+fileFormatVersion: 2
+guid: fbd5f1f95f731364e80cd74ad5ba71a1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4736167734938142671
+    second: Cristal_Sudeste_0
+  - first:
+      213: 8381837882780797528
+    second: Cristal_Sudeste_1
+  - first:
+      213: -3074043222128994667
+    second: Cristal_Sudeste_2
+  - first:
+      213: 6760004228191523246
+    second: Cristal_Sudeste_3
+  - first:
+      213: 7804299323238426899
+    second: Cristal_Sudeste_4
+  - first:
+      213: 5856086371949011294
+    second: Cristal_Sudeste_5
+  - first:
+      213: -1577091808128429458
+    second: Cristal_Sudeste_6
+  - first:
+      213: -1047051127501044806
+    second: Cristal_Sudeste_7
+  - first:
+      213: -8321781483094238706
+    second: Cristal_Sudeste_8
+  - first:
+      213: 2353417133127021003
+    second: Cristal_Sudeste_9
+  - first:
+      213: -8952881916378207973
+    second: Cristal_Sudeste_10
+  - first:
+      213: 4821802983624704616
+    second: Cristal_Sudeste_11
+  - first:
+      213: -5904017747429924922
+    second: Cristal_Sudeste_12
+  - first:
+      213: 2711982082969059064
+    second: Cristal_Sudeste_13
+  - first:
+      213: -4245054323628347181
+    second: Cristal_Sudeste_14
+  - first:
+      213: 8776345461447265895
+    second: Cristal_Sudeste_15
+  - first:
+      213: 2447742592037845870
+    second: Cristal_Sudeste_16
+  - first:
+      213: 4799432701352997823
+    second: Cristal_Sudeste_17
+  - first:
+      213: -8775914060014786602
+    second: Cristal_Sudeste_18
+  - first:
+      213: -6413369322442395928
+    second: Cristal_Sudeste_19
+  - first:
+      213: -2517677226617711613
+    second: Cristal_Sudeste_20
+  - first:
+      213: 1893411228353256895
+    second: Cristal_Sudeste_21
+  - first:
+      213: 8767618816074241412
+    second: Cristal_Sudeste_22
+  - first:
+      213: -3573507400966001235
+    second: Cristal_Sudeste_23
+  - first:
+      213: 5933751009713735326
+    second: Cristal_Sudeste_24
+  - first:
+      213: -7179293719895787911
+    second: Cristal_Sudeste_25
+  - first:
+      213: 2575659140226976114
+    second: Cristal_Sudeste_26
+  - first:
+      213: -5905369662535554452
+    second: Cristal_Sudeste_27
+  - first:
+      213: -8735017847423829060
+    second: Cristal_Sudeste_28
+  - first:
+      213: 6226922610654515383
+    second: Cristal_Sudeste_29
+  - first:
+      213: 153025140941564085
+    second: Cristal_Sudeste_30
+  - first:
+      213: 9114631686820564840
+    second: Cristal_Sudeste_31
+  - first:
+      213: 6514537983855392372
+    second: Cristal_Sudeste_32
+  - first:
+      213: -578097118951155774
+    second: Cristal_Sudeste_33
+  - first:
+      213: -3874941858937145603
+    second: Cristal_Sudeste_34
+  - first:
+      213: -1744974961137540950
+    second: Cristal_Sudeste_35
+  - first:
+      213: -776335995445984210
+    second: Cristal_Sudeste_36
+  - first:
+      213: -1684316203071173660
+    second: Cristal_Sudeste_37
+  - first:
+      213: 2060596547817651816
+    second: Cristal_Sudeste_38
+  - first:
+      213: -5013138622781232089
+    second: Cristal_Sudeste_39
+  - first:
+      213: -599686031897324789
+    second: Cristal_Sudeste_40
+  - first:
+      213: 1580966380822853385
+    second: Cristal_Sudeste_41
+  - first:
+      213: 7089757797413012665
+    second: Cristal_Sudeste_42
+  - first:
+      213: 8602622892351708993
+    second: Cristal_Sudeste_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cristal_Sudeste_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 520
+        height: 715
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc787ad267f3ab140800000000000000
+      internalID: 4736167734938142671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_1
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 655
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85acf004525425470800000000000000
+      internalID: 8381837882780797528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_2
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 679
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596ddc8f9fdc655d0800000000000000
+      internalID: -3074043222128994667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_3
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 691
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea19e7d870c50dd50800000000000000
+      internalID: 6760004228191523246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_4
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 691
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 319a272b2e07e4c60800000000000000
+      internalID: 7804299323238426899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_5
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 664
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51e606478ff44150800000000000000
+      internalID: 5856086371949011294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_6
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 648
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6293563b5b0d1ae0800000000000000
+      internalID: -1577091808128429458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_7
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 675
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3c0ab0c802871f0800000000000000
+      internalID: -1047051127501044806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_8
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 673
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a9eb1f4d7138c80800000000000000
+      internalID: -8321781483094238706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_9
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 673
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc1ba54e96409a020800000000000000
+      internalID: 2353417133127021003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_10
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 673
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19224ad459f0c380800000000000000
+      internalID: -8952881916378207973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_11
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 675
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8628edf344c7ae240800000000000000
+      internalID: 4821802983624704616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_12
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 608
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf56d8b327b01ea0800000000000000
+      internalID: -5904017747429924922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_13
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 629
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe3894f555e2a520800000000000000
+      internalID: 2711982082969059064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_14
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 631
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d075eb75998615c0800000000000000
+      internalID: -4245054323628347181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_15
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 584
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e0da7b2b7dbc970800000000000000
+      internalID: 8776345461447265895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_16
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 540
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b72043be028f120800000000000000
+      internalID: 2447742592037845870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_17
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 557
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb3f9870d920b9240800000000000000
+      internalID: 4799432701352997823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_18
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 490
+        width: 41
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d76671c8a0b53680800000000000000
+      internalID: -8775914060014786602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_19
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 431
+        width: 33
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eeee6aa4922ff6a0800000000000000
+      internalID: -6413369322442395928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_20
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 401
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3045c50d6e96f0dd0800000000000000
+      internalID: -2517677226617711613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_21
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 304
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd5bbffa7fb64a10800000000000000
+      internalID: 1893411228353256895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_22
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 297
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485d2224cd6dca970800000000000000
+      internalID: 8767618816074241412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_23
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 295
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad213bb3f9586ec0800000000000000
+      internalID: -3573507400966001235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_24
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 264
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e964a9fda1be85250800000000000000
+      internalID: 5933751009713735326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_25
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 276
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9763b6736660e5c90800000000000000
+      internalID: -7179293719895787911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_26
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 266
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27987b377549eb320800000000000000
+      internalID: 2575659140226976114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_27
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 218
+        width: 92
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a23357499eb0ea0800000000000000
+      internalID: -5905369662535554452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_28
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 200
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbbfa914c8bf6c680800000000000000
+      internalID: -8735017847423829060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_29
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 202
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b019eb6f197a6650800000000000000
+      internalID: 6226922610654515383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_30
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 144
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8a68f0e87af1200800000000000000
+      internalID: 153025140941564085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 14
+        width: 32
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f857f4a3dad7e70800000000000000
+      internalID: 9114631686820564840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_32
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 31
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4767d73e7c9486a50800000000000000
+      internalID: 6514537983855392372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_33
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 46
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c75d33bbbf2af7f0800000000000000
+      internalID: -578097118951155774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_34
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 27
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df672ccd8e0793ac0800000000000000
+      internalID: -3874941858937145603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_35
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 18
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa02273a48a98c7e0800000000000000
+      internalID: -1744974961137540950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_36
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 23
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24c71d7686e935f0800000000000000
+      internalID: -776335995445984210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_37
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 33
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb0282565b10a8e0800000000000000
+      internalID: -1684316203071173660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_38
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 23
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e311a84a5b89c10800000000000000
+      internalID: 2060596547817651816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_39
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 16
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c655bbbf0cd6ab0800000000000000
+      internalID: -5013138622781232089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_40
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 31
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b031ff33bbc7da7f0800000000000000
+      internalID: -599686031897324789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_41
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 31
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907f7ca0c88b0f510800000000000000
+      internalID: 1580966380822853385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_42
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 19
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b4cb525721e36260800000000000000
+      internalID: 7089757797413012665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Sudeste_43
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 0
+        width: 45
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f544321f7a26770800000000000000
+      internalID: 8602622892351708993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cristal_Sudeste_0: 4736167734938142671
+      Cristal_Sudeste_1: 8381837882780797528
+      Cristal_Sudeste_10: -8952881916378207973
+      Cristal_Sudeste_11: 4821802983624704616
+      Cristal_Sudeste_12: -5904017747429924922
+      Cristal_Sudeste_13: 2711982082969059064
+      Cristal_Sudeste_14: -4245054323628347181
+      Cristal_Sudeste_15: 8776345461447265895
+      Cristal_Sudeste_16: 2447742592037845870
+      Cristal_Sudeste_17: 4799432701352997823
+      Cristal_Sudeste_18: -8775914060014786602
+      Cristal_Sudeste_19: -6413369322442395928
+      Cristal_Sudeste_2: -3074043222128994667
+      Cristal_Sudeste_20: -2517677226617711613
+      Cristal_Sudeste_21: 1893411228353256895
+      Cristal_Sudeste_22: 8767618816074241412
+      Cristal_Sudeste_23: -3573507400966001235
+      Cristal_Sudeste_24: 5933751009713735326
+      Cristal_Sudeste_25: -7179293719895787911
+      Cristal_Sudeste_26: 2575659140226976114
+      Cristal_Sudeste_27: -5905369662535554452
+      Cristal_Sudeste_28: -8735017847423829060
+      Cristal_Sudeste_29: 6226922610654515383
+      Cristal_Sudeste_3: 6760004228191523246
+      Cristal_Sudeste_30: 153025140941564085
+      Cristal_Sudeste_31: 9114631686820564840
+      Cristal_Sudeste_32: 6514537983855392372
+      Cristal_Sudeste_33: -578097118951155774
+      Cristal_Sudeste_34: -3874941858937145603
+      Cristal_Sudeste_35: -1744974961137540950
+      Cristal_Sudeste_36: -776335995445984210
+      Cristal_Sudeste_37: -1684316203071173660
+      Cristal_Sudeste_38: 2060596547817651816
+      Cristal_Sudeste_39: -5013138622781232089
+      Cristal_Sudeste_4: 7804299323238426899
+      Cristal_Sudeste_40: -599686031897324789
+      Cristal_Sudeste_41: 1580966380822853385
+      Cristal_Sudeste_42: 7089757797413012665
+      Cristal_Sudeste_43: 8602622892351708993
+      Cristal_Sudeste_5: 5856086371949011294
+      Cristal_Sudeste_6: -1577091808128429458
+      Cristal_Sudeste_7: -1047051127501044806
+      Cristal_Sudeste_8: -8321781483094238706
+      Cristal_Sudeste_9: 2353417133127021003
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

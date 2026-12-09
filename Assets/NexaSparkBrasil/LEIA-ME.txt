@@ -1,0 +1,11 @@
+SPARK PARA UNITY 6
+
+1. Pare Play na Unity.
+2. Copie a pasta NexaSparkBrasil deste pacote para a pasta Assets do projeto. Escolha mesclar/substituir quando solicitado.
+3. Volte a Unity e aguarde compilar.
+4. Abra Fase_Norte_Automatica.
+5. Menu Nexa Spark Brasil > 4 - CONFIGURAR SPRITES DO SPARK.
+6. Ctrl+S e Play.
+
+Nao substitui NexaNorteGame.cs.
+Os sprites sao recortes de uma arte gerada; pequenas diferencas entre poses podem exigir retoques futuros.

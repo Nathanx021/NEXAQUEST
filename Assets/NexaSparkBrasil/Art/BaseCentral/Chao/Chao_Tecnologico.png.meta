@@ -1,0 +1,2184 @@
+fileFormatVersion: 2
+guid: 69786bafd81f77b449b233d6d425d328
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1702697255723272643
+    second: Chao_Tecnologico_0
+  - first:
+      213: 6946027645689819054
+    second: Chao_Tecnologico_1
+  - first:
+      213: -7446356075623932016
+    second: Chao_Tecnologico_2
+  - first:
+      213: 246562491433043259
+    second: Chao_Tecnologico_3
+  - first:
+      213: 5766001946826985044
+    second: Chao_Tecnologico_4
+  - first:
+      213: 5514620404653524408
+    second: Chao_Tecnologico_5
+  - first:
+      213: 1301725908571911053
+    second: Chao_Tecnologico_6
+  - first:
+      213: 2672854232269968406
+    second: Chao_Tecnologico_7
+  - first:
+      213: 3670911981928346089
+    second: Chao_Tecnologico_8
+  - first:
+      213: -5960226350833009025
+    second: Chao_Tecnologico_9
+  - first:
+      213: -7488151733703789699
+    second: Chao_Tecnologico_10
+  - first:
+      213: 7926269485591180495
+    second: Chao_Tecnologico_11
+  - first:
+      213: 1137421359024868033
+    second: Chao_Tecnologico_12
+  - first:
+      213: -8578060487320736501
+    second: Chao_Tecnologico_13
+  - first:
+      213: 5249882443842796266
+    second: Chao_Tecnologico_14
+  - first:
+      213: -3052724501763574600
+    second: Chao_Tecnologico_15
+  - first:
+      213: -1837725737232826730
+    second: Chao_Tecnologico_16
+  - first:
+      213: -8775630223472419572
+    second: Chao_Tecnologico_17
+  - first:
+      213: 6307554957398851668
+    second: Chao_Tecnologico_18
+  - first:
+      213: 7174809971802260013
+    second: Chao_Tecnologico_19
+  - first:
+      213: -3376028758354323961
+    second: Chao_Tecnologico_20
+  - first:
+      213: 1694580402396500751
+    second: Chao_Tecnologico_21
+  - first:
+      213: -769495612136993409
+    second: Chao_Tecnologico_22
+  - first:
+      213: -4359525593930254867
+    second: Chao_Tecnologico_23
+  - first:
+      213: -5633133202243754779
+    second: Chao_Tecnologico_24
+  - first:
+      213: 7635236276157478905
+    second: Chao_Tecnologico_25
+  - first:
+      213: -6571862380578833101
+    second: Chao_Tecnologico_26
+  - first:
+      213: -8971343489804435845
+    second: Chao_Tecnologico_27
+  - first:
+      213: -1619946339591182379
+    second: Chao_Tecnologico_28
+  - first:
+      213: 9169269541141609667
+    second: Chao_Tecnologico_29
+  - first:
+      213: 8982354567515190414
+    second: Chao_Tecnologico_30
+  - first:
+      213: 4514679491015632341
+    second: Chao_Tecnologico_31
+  - first:
+      213: 4653286226166085389
+    second: Chao_Tecnologico_32
+  - first:
+      213: 1690451278517443864
+    second: Chao_Tecnologico_33
+  - first:
+      213: 4437140415823830835
+    second: Chao_Tecnologico_34
+  - first:
+      213: 388396949252003632
+    second: Chao_Tecnologico_35
+  - first:
+      213: 3226828136309967303
+    second: Chao_Tecnologico_36
+  - first:
+      213: 655353600247548210
+    second: Chao_Tecnologico_37
+  - first:
+      213: 6419415851762314856
+    second: Chao_Tecnologico_38
+  - first:
+      213: 4415712855508979587
+    second: Chao_Tecnologico_39
+  - first:
+      213: 4646551718529609359
+    second: Chao_Tecnologico_40
+  - first:
+      213: -4880184863544313913
+    second: Chao_Tecnologico_41
+  - first:
+      213: -4120823332635377428
+    second: Chao_Tecnologico_42
+  - first:
+      213: -3297237588428011588
+    second: Chao_Tecnologico_43
+  - first:
+      213: -5791671389183773884
+    second: Chao_Tecnologico_44
+  - first:
+      213: 2929956619961999128
+    second: Chao_Tecnologico_45
+  - first:
+      213: -7624411232143117507
+    second: Chao_Tecnologico_46
+  - first:
+      213: 6091633331456946823
+    second: Chao_Tecnologico_47
+  - first:
+      213: -6245261145099546064
+    second: Chao_Tecnologico_48
+  - first:
+      213: -4790351652703604526
+    second: Chao_Tecnologico_49
+  - first:
+      213: -5664776619854123439
+    second: Chao_Tecnologico_50
+  - first:
+      213: 8203246675884228889
+    second: Chao_Tecnologico_51
+  - first:
+      213: -8205059672765164294
+    second: Chao_Tecnologico_52
+  - first:
+      213: 5554915347321692275
+    second: Chao_Tecnologico_53
+  - first:
+      213: 3472089558661012484
+    second: Chao_Tecnologico_54
+  - first:
+      213: 4110354221632826451
+    second: Chao_Tecnologico_55
+  - first:
+      213: 3438191340636938422
+    second: Chao_Tecnologico_56
+  - first:
+      213: -2985548940015323705
+    second: Chao_Tecnologico_57
+  - first:
+      213: 2640058405483798914
+    second: Chao_Tecnologico_58
+  - first:
+      213: 3153232580393979508
+    second: Chao_Tecnologico_59
+  - first:
+      213: 8099890414493445779
+    second: Chao_Tecnologico_60
+  - first:
+      213: 1697034207265909248
+    second: Chao_Tecnologico_61
+  - first:
+      213: 826505031668558523
+    second: Chao_Tecnologico_62
+  - first:
+      213: 7939216630037534159
+    second: Chao_Tecnologico_63
+  - first:
+      213: 7332925645711612130
+    second: Chao_Tecnologico_64
+  - first:
+      213: -7048114276788867706
+    second: Chao_Tecnologico_65
+  - first:
+      213: -8233289250427503791
+    second: Chao_Tecnologico_66
+  - first:
+      213: -2733054125138233640
+    second: Chao_Tecnologico_67
+  - first:
+      213: -300573482431786845
+    second: Chao_Tecnologico_68
+  - first:
+      213: 7947542987316014322
+    second: Chao_Tecnologico_69
+  - first:
+      213: 2377310198671045257
+    second: Chao_Tecnologico_70
+  - first:
+      213: -2827585649081580124
+    second: Chao_Tecnologico_71
+  - first:
+      213: -8466281424235428030
+    second: Chao_Tecnologico_72
+  - first:
+      213: 5830975726830192253
+    second: Chao_Tecnologico_73
+  - first:
+      213: 2130187626245478828
+    second: Chao_Tecnologico_74
+  - first:
+      213: -1312106747406938748
+    second: Chao_Tecnologico_75
+  - first:
+      213: -8136898175472590432
+    second: Chao_Tecnologico_76
+  - first:
+      213: -8279692567698591987
+    second: Chao_Tecnologico_77
+  - first:
+      213: 842146597302830446
+    second: Chao_Tecnologico_78
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Chao_Tecnologico_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 634
+        width: 5
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c90b6ff12231a710800000000000000
+      internalID: 1702697255723272643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_1
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 588
+        width: 63
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaf6265975f356060800000000000000
+      internalID: 6946027645689819054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_2
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 576
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f1d590a9a39a890800000000000000
+      internalID: -7446356075623932016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_3
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 518
+        width: 106
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b354dc49747fb6300800000000000000
+      internalID: 246562491433043259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_4
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 580
+        width: 88
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e45d69834f40050800000000000000
+      internalID: 5766001946826985044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_5
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 568
+        width: 82
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b58e725a0ed78c40800000000000000
+      internalID: 5514620404653524408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_6
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 618
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d83f95721d8a01210800000000000000
+      internalID: 1301725908571911053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_7
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 612
+        width: 45
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 614d9da43c2e71520800000000000000
+      internalID: 2672854232269968406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_8
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 536
+        width: 122
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e1709c8ff2b1f230800000000000000
+      internalID: 3670911981928346089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_9
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 604
+        width: 39
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7efca966b5094da0800000000000000
+      internalID: -5960226350833009025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_10
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 565
+        width: 62
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d733c501cadb41890800000000000000
+      internalID: -7488151733703789699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_11
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 536
+        width: 104
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc43eaa1a14cffd60800000000000000
+      internalID: 7926269485591180495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_12
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 624
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca8e9023bee8cf00800000000000000
+      internalID: 1137421359024868033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_13
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 566
+        width: 52
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0dee6f6f6b94f880800000000000000
+      internalID: -8578060487320736501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_14
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 612
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea3fc184445bd840800000000000000
+      internalID: 5249882443842796266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_15
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 616
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4304b5d3b82a5d0800000000000000
+      internalID: -3052724501763574600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_16
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 518
+        width: 42
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ef4adbd261f76e0800000000000000
+      internalID: -1837725737232826730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_17
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 548
+        width: 74
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d9eb99ec2b63680800000000000000
+      internalID: -8775630223472419572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_18
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 628
+        width: 55
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450430d90dfe88750800000000000000
+      internalID: 6307554957398851668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_19
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 584
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d224434d7ab029360800000000000000
+      internalID: 7174809971802260013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_20
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 603
+        width: 36
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70699c23bbfe521d0800000000000000
+      internalID: -3376028758354323961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_21
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 580
+        width: 55
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f039e20d5eb548710800000000000000
+      internalID: 1694580402396500751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_22
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 610
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d4a5651d33255f0800000000000000
+      internalID: -769495612136993409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_23
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 610
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de53090f19adf73c0800000000000000
+      internalID: -4359525593930254867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_24
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 560
+        width: 93
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e46dcbb23713d1b0800000000000000
+      internalID: -5633133202243754779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_25
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 614
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f7fa80a0fec5f960800000000000000
+      internalID: 7635236276157478905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_26
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 593
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33d78dcebfd0cc4a0800000000000000
+      internalID: -6571862380578833101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_27
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 618
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e7134d0a26f7380800000000000000
+      internalID: -8971343489804435845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_28
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 610
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d72971136bc489e0800000000000000
+      internalID: -1619946339591182379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_29
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 607
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ccfd89111acf3f70800000000000000
+      internalID: 9169269541141609667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_30
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 577
+        width: 74
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e84b95b73ebb7ac70800000000000000
+      internalID: 8982354567515190414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_31
+      rect:
+        serializedVersion: 2
+        x: 1969
+        y: 588
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d56ab8c31d57ae30800000000000000
+      internalID: 4514679491015632341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_32
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 578
+        width: 47
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07f8d42b2bc39040800000000000000
+      internalID: 4653286226166085389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 552
+        width: 84
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d132e3b70b57710800000000000000
+      internalID: 1690451278517443864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_34
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 592
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f55bff2b3e39d30800000000000000
+      internalID: 4437140415823830835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_35
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 588
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 037d200b7fcd36500800000000000000
+      internalID: 388396949252003632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_36
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 586
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c9cdffe71ff7cc20800000000000000
+      internalID: 3226828136309967303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_37
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 594
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239470190a8481900800000000000000
+      internalID: 655353600247548210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_38
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 597
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86eedc5a4b8561950800000000000000
+      internalID: 6419415851762314856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_39
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 562
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38f0db65273c74d30800000000000000
+      internalID: 4415712855508979587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_40
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 578
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e20756b2edb7040800000000000000
+      internalID: 4646551718529609359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_41
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 598
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c7f33219b9164cb0800000000000000
+      internalID: -4880184863544313913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_42
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 574
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce080241305efc6c0800000000000000
+      internalID: -4120823332635377428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_43
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 588
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb7cea102ebdd32d0800000000000000
+      internalID: -3297237588428011588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_44
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 590
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44378ef9e89df9fa0800000000000000
+      internalID: -5791671389183773884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_45
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 564
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f9324b50c49a820800000000000000
+      internalID: 2929956619961999128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_46
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 565
+        width: 40
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d337c965166a03690800000000000000
+      internalID: -7624411232143117507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_47
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 566
+        width: 41
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782bb677d34d98450800000000000000
+      internalID: 6091633331456946823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_48
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 554
+        width: 60
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032daccc3106459a0800000000000000
+      internalID: -6245261145099546064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_49
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 584
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d0756f5d80458db0800000000000000
+      internalID: -4790351652703604526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_50
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 590
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15e28a17daba261b0800000000000000
+      internalID: -5664776619854123439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_51
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 586
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 911cbf89369c7d170800000000000000
+      internalID: 8203246675884228889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_52
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 562
+        width: 35
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af413fb23b5c12e80800000000000000
+      internalID: -8205059672765164294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_53
+      rect:
+        serializedVersion: 2
+        x: 1838
+        y: 592
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370a972c316071d40800000000000000
+      internalID: 5554915347321692275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_54
+      rect:
+        serializedVersion: 2
+        x: 1929
+        y: 552
+        width: 41
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40c1554ce075f2030800000000000000
+      internalID: 3472089558661012484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_55
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 594
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ca3711369ea0930800000000000000
+      internalID: 4110354221632826451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_56
+      rect:
+        serializedVersion: 2
+        x: 2087
+        y: 584
+        width: 85
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b02d78dec8e6bf20800000000000000
+      internalID: 3438191340636938422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_57
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 562
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5b7d2ae033196d0800000000000000
+      internalID: -2985548940015323705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_58
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 538
+        width: 69
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2816525d12f53a420800000000000000
+      internalID: 2640058405483798914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_59
+      rect:
+        serializedVersion: 2
+        x: 1963
+        y: 566
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e4298435882cb20800000000000000
+      internalID: 3153232580393979508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_60
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 514
+        width: 12
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e297bba67986070800000000000000
+      internalID: 8099890414493445779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_61
+      rect:
+        serializedVersion: 2
+        x: 2019
+        y: 546
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a65c7ce931d8710800000000000000
+      internalID: 1697034207265909248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_62
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2172
+        height: 523
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba6da182f5587b00800000000000000
+      internalID: 826505031668558523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_63
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 514
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc5d2441673cd2e60800000000000000
+      internalID: 7939216630037534159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_64
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 506
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e81ef4f509c3c560800000000000000
+      internalID: 7332925645711612130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_65
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 512
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68de3a36861103e90800000000000000
+      internalID: -7048114276788867706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_66
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 506
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15bf93f6c0b7dbd80800000000000000
+      internalID: -8233289250427503791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_67
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 514
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d63837e0cd321ad0800000000000000
+      internalID: -2733054125138233640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_68
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 514
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a050ce920624dbf0800000000000000
+      internalID: -300573482431786845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_69
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 516
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc2e143d385b4e60800000000000000
+      internalID: 7947542987316014322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_70
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 506
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98273b8b707edf020800000000000000
+      internalID: 2377310198671045257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_71
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 507
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a5008655d562c8d0800000000000000
+      internalID: -2827585649081580124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_72
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 485
+        width: 36
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24785f3a6e9b18a80800000000000000
+      internalID: -8466281424235428030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_73
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 485
+        width: 15
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7683ab9789cbe050800000000000000
+      internalID: 5830975726830192253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_74
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 516
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca95b4f1c52ff8d10800000000000000
+      internalID: 2130187626245478828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_75
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 502
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d8a657dd57acde0800000000000000
+      internalID: -1312106747406938748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_76
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 499
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1ae65783ee31f80800000000000000
+      internalID: -8136898175472590432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_77
+      rect:
+        serializedVersion: 2
+        x: 1941
+        y: 500
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f22e43a7f981d80800000000000000
+      internalID: -8279692567698591987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chao_Tecnologico_78
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 480
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e650a0d4ed7efab00800000000000000
+      internalID: 842146597302830446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Chao_Tecnologico_0: 1702697255723272643
+      Chao_Tecnologico_1: 6946027645689819054
+      Chao_Tecnologico_10: -7488151733703789699
+      Chao_Tecnologico_11: 7926269485591180495
+      Chao_Tecnologico_12: 1137421359024868033
+      Chao_Tecnologico_13: -8578060487320736501
+      Chao_Tecnologico_14: 5249882443842796266
+      Chao_Tecnologico_15: -3052724501763574600
+      Chao_Tecnologico_16: -1837725737232826730
+      Chao_Tecnologico_17: -8775630223472419572
+      Chao_Tecnologico_18: 6307554957398851668
+      Chao_Tecnologico_19: 7174809971802260013
+      Chao_Tecnologico_2: -7446356075623932016
+      Chao_Tecnologico_20: -3376028758354323961
+      Chao_Tecnologico_21: 1694580402396500751
+      Chao_Tecnologico_22: -769495612136993409
+      Chao_Tecnologico_23: -4359525593930254867
+      Chao_Tecnologico_24: -5633133202243754779
+      Chao_Tecnologico_25: 7635236276157478905
+      Chao_Tecnologico_26: -6571862380578833101
+      Chao_Tecnologico_27: -8971343489804435845
+      Chao_Tecnologico_28: -1619946339591182379
+      Chao_Tecnologico_29: 9169269541141609667
+      Chao_Tecnologico_3: 246562491433043259
+      Chao_Tecnologico_30: 8982354567515190414
+      Chao_Tecnologico_31: 4514679491015632341
+      Chao_Tecnologico_32: 4653286226166085389
+      Chao_Tecnologico_33: 1690451278517443864
+      Chao_Tecnologico_34: 4437140415823830835
+      Chao_Tecnologico_35: 388396949252003632
+      Chao_Tecnologico_36: 3226828136309967303
+      Chao_Tecnologico_37: 655353600247548210
+      Chao_Tecnologico_38: 6419415851762314856
+      Chao_Tecnologico_39: 4415712855508979587
+      Chao_Tecnologico_4: 5766001946826985044
+      Chao_Tecnologico_40: 4646551718529609359
+      Chao_Tecnologico_41: -4880184863544313913
+      Chao_Tecnologico_42: -4120823332635377428
+      Chao_Tecnologico_43: -3297237588428011588
+      Chao_Tecnologico_44: -5791671389183773884
+      Chao_Tecnologico_45: 2929956619961999128
+      Chao_Tecnologico_46: -7624411232143117507
+      Chao_Tecnologico_47: 6091633331456946823
+      Chao_Tecnologico_48: -6245261145099546064
+      Chao_Tecnologico_49: -4790351652703604526
+      Chao_Tecnologico_5: 5514620404653524408
+      Chao_Tecnologico_50: -5664776619854123439
+      Chao_Tecnologico_51: 8203246675884228889
+      Chao_Tecnologico_52: -8205059672765164294
+      Chao_Tecnologico_53: 5554915347321692275
+      Chao_Tecnologico_54: 3472089558661012484
+      Chao_Tecnologico_55: 4110354221632826451
+      Chao_Tecnologico_56: 3438191340636938422
+      Chao_Tecnologico_57: -2985548940015323705
+      Chao_Tecnologico_58: 2640058405483798914
+      Chao_Tecnologico_59: 3153232580393979508
+      Chao_Tecnologico_6: 1301725908571911053
+      Chao_Tecnologico_60: 8099890414493445779
+      Chao_Tecnologico_61: 1697034207265909248
+      Chao_Tecnologico_62: 826505031668558523
+      Chao_Tecnologico_63: 7939216630037534159
+      Chao_Tecnologico_64: 7332925645711612130
+      Chao_Tecnologico_65: -7048114276788867706
+      Chao_Tecnologico_66: -8233289250427503791
+      Chao_Tecnologico_67: -2733054125138233640
+      Chao_Tecnologico_68: -300573482431786845
+      Chao_Tecnologico_69: 7947542987316014322
+      Chao_Tecnologico_7: 2672854232269968406
+      Chao_Tecnologico_70: 2377310198671045257
+      Chao_Tecnologico_71: -2827585649081580124
+      Chao_Tecnologico_72: -8466281424235428030
+      Chao_Tecnologico_73: 5830975726830192253
+      Chao_Tecnologico_74: 2130187626245478828
+      Chao_Tecnologico_75: -1312106747406938748
+      Chao_Tecnologico_76: -8136898175472590432
+      Chao_Tecnologico_77: -8279692567698591987
+      Chao_Tecnologico_78: 842146597302830446
+      Chao_Tecnologico_8: 3670911981928346089
+      Chao_Tecnologico_9: -5960226350833009025
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

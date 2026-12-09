@@ -1,0 +1,1274 @@
+fileFormatVersion: 2
+guid: 42bb16cea7a3ec542aa3991b2b27390c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5974835588364898740
+    second: Cristal_Nordeste_0
+  - first:
+      213: 3002089791021296659
+    second: Cristal_Nordeste_1
+  - first:
+      213: 4976454256674179122
+    second: Cristal_Nordeste_2
+  - first:
+      213: 6121031035550715589
+    second: Cristal_Nordeste_3
+  - first:
+      213: -2453144523329515059
+    second: Cristal_Nordeste_4
+  - first:
+      213: 4159682448209597254
+    second: Cristal_Nordeste_5
+  - first:
+      213: 3128959061575312029
+    second: Cristal_Nordeste_6
+  - first:
+      213: -7219073225173825420
+    second: Cristal_Nordeste_7
+  - first:
+      213: 45475656923648160
+    second: Cristal_Nordeste_8
+  - first:
+      213: -8887091626067750279
+    second: Cristal_Nordeste_9
+  - first:
+      213: -3906404771468810238
+    second: Cristal_Nordeste_10
+  - first:
+      213: 5809747601538457248
+    second: Cristal_Nordeste_11
+  - first:
+      213: 9123817378195600201
+    second: Cristal_Nordeste_12
+  - first:
+      213: -611288309147584508
+    second: Cristal_Nordeste_13
+  - first:
+      213: -1452918283018141397
+    second: Cristal_Nordeste_14
+  - first:
+      213: 8915680733569764053
+    second: Cristal_Nordeste_15
+  - first:
+      213: 1662393830957743236
+    second: Cristal_Nordeste_16
+  - first:
+      213: -8294231703848819065
+    second: Cristal_Nordeste_17
+  - first:
+      213: 6372178691246911817
+    second: Cristal_Nordeste_18
+  - first:
+      213: -8654511049326925660
+    second: Cristal_Nordeste_19
+  - first:
+      213: 4495811457740732867
+    second: Cristal_Nordeste_20
+  - first:
+      213: 5642565821325626699
+    second: Cristal_Nordeste_21
+  - first:
+      213: 3441556177105854179
+    second: Cristal_Nordeste_22
+  - first:
+      213: 3717373182175650913
+    second: Cristal_Nordeste_23
+  - first:
+      213: 8982642651377572890
+    second: Cristal_Nordeste_24
+  - first:
+      213: 2948689785397661901
+    second: Cristal_Nordeste_25
+  - first:
+      213: 2158472670859030204
+    second: Cristal_Nordeste_26
+  - first:
+      213: 8138167823518262085
+    second: Cristal_Nordeste_27
+  - first:
+      213: -3722908201805568462
+    second: Cristal_Nordeste_28
+  - first:
+      213: 1929387044242063236
+    second: Cristal_Nordeste_29
+  - first:
+      213: 922021043806020262
+    second: Cristal_Nordeste_30
+  - first:
+      213: -896375263902406709
+    second: Cristal_Nordeste_31
+  - first:
+      213: -2376545476827696299
+    second: Cristal_Nordeste_32
+  - first:
+      213: 4406403533222273315
+    second: Cristal_Nordeste_33
+  - first:
+      213: 9200209021868911170
+    second: Cristal_Nordeste_34
+  - first:
+      213: -1215638861327132575
+    second: Cristal_Nordeste_35
+  - first:
+      213: -1739753923884011135
+    second: Cristal_Nordeste_36
+  - first:
+      213: 8812456835631977914
+    second: Cristal_Nordeste_37
+  - first:
+      213: -6295375326017781073
+    second: Cristal_Nordeste_38
+  - first:
+      213: 1256362890378643893
+    second: Cristal_Nordeste_39
+  - first:
+      213: -8454636287372343628
+    second: Cristal_Nordeste_40
+  - first:
+      213: -6822994031235874347
+    second: Cristal_Nordeste_41
+  - first:
+      213: -6076191678213214627
+    second: Cristal_Nordeste_42
+  - first:
+      213: 6409963443465302797
+    second: Cristal_Nordeste_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cristal_Nordeste_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 520
+        height: 715
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ee52c30be151da0800000000000000
+      internalID: -5974835588364898740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_1
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 655
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31ca6a952c099a920800000000000000
+      internalID: 3002089791021296659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_2
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 679
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2388b02b7caef0540800000000000000
+      internalID: 4976454256674179122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_3
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 691
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce4425db4542f450800000000000000
+      internalID: 6121031035550715589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_4
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 691
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1df38ad0ea4fdd0800000000000000
+      internalID: -2453144523329515059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_5
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 664
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643d5ffc5292ab930800000000000000
+      internalID: 4159682448209597254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_6
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 648
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d92afe540bb4c6b20800000000000000
+      internalID: 3128959061575312029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_7
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 675
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4780bf56623b0db90800000000000000
+      internalID: -7219073225173825420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_8
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 673
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a09cd87edf81a000800000000000000
+      internalID: 45475656923648160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_9
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 673
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97212ed7045baa480800000000000000
+      internalID: -8887091626067750279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_10
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 673
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 208e5bfae89a9c9c0800000000000000
+      internalID: -3906404771468810238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_11
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 675
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae906889ae50a050800000000000000
+      internalID: 5809747601538457248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_12
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 608
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94372eeb09f4e9e70800000000000000
+      internalID: 9123817378195600201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_13
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 629
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408b8e585844487f0800000000000000
+      internalID: -611288309147584508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_14
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 631
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b21880df48236dbe0800000000000000
+      internalID: -1452918283018141397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_15
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 584
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da483fc36cdabb70800000000000000
+      internalID: 8915680733569764053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_16
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 540
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c790ba162021710800000000000000
+      internalID: 1662393830957743236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_17
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 557
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 786ee47c538f4ec80800000000000000
+      internalID: -8294231703848819065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_18
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 490
+        width: 41
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941f51922c68e6850800000000000000
+      internalID: 6372178691246911817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_19
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 431
+        width: 33
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a8ec20ed0005e780800000000000000
+      internalID: -8654511049326925660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_20
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 401
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c974c373b4546e30800000000000000
+      internalID: 4495811457740732867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_21
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 304
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4dcfd908bb6e4e40800000000000000
+      internalID: 5642565821325626699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_22
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 297
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee12f2eb1dd2cf20800000000000000
+      internalID: 3441556177105854179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_23
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 295
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 164a425b633c69330800000000000000
+      internalID: 3717373182175650913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_24
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 264
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c12ab36e1c8ac70800000000000000
+      internalID: 8982642651377572890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_25
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 276
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc0537bacb9dbe820800000000000000
+      internalID: 2948689785397661901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_26
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 266
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbee0f3457f64fd10800000000000000
+      internalID: 2158472670859030204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_27
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 218
+        width: 92
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 543e153848490f070800000000000000
+      internalID: 8138167823518262085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_28
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 200
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 236adfb17b2955cc0800000000000000
+      internalID: -3722908201805568462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_29
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 202
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ff94e5b4f86ca10800000000000000
+      internalID: 1929387044242063236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_30
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 144
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a22e77114dabcc00800000000000000
+      internalID: 922021043806020262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 14
+        width: 32
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc766a9527f6f83f0800000000000000
+      internalID: -896375263902406709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_32
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 31
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 553bf15fa70d40fd0800000000000000
+      internalID: -2376545476827696299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_33
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 46
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3216db6daa0b62d30800000000000000
+      internalID: 4406403533222273315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_34
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 27
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a27df4c55bdaf70800000000000000
+      internalID: 9200209021868911170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_35
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 18
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1689f6775ee212fe0800000000000000
+      internalID: -1215638861327132575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_36
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 23
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1813d4a16072bd7e0800000000000000
+      internalID: -1739753923884011135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_37
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 33
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab59e463dc22c4a70800000000000000
+      internalID: 8812456835631977914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_38
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 23
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa283fcce7552a8a0800000000000000
+      internalID: -6295375326017781073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_39
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 16
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b9800e646f7f6110800000000000000
+      internalID: 1256362890378643893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_40
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 31
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b64b0a57191baa80800000000000000
+      internalID: -8454636287372343628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_41
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 31
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1439f041bdf41a0800000000000000
+      internalID: -6822994031235874347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_42
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 19
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5eaae89cd70daba0800000000000000
+      internalID: -6076191678213214627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Nordeste_43
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 0
+        width: 45
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d033df65ac3c4f850800000000000000
+      internalID: 6409963443465302797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cristal_Nordeste_0: -5974835588364898740
+      Cristal_Nordeste_1: 3002089791021296659
+      Cristal_Nordeste_10: -3906404771468810238
+      Cristal_Nordeste_11: 5809747601538457248
+      Cristal_Nordeste_12: 9123817378195600201
+      Cristal_Nordeste_13: -611288309147584508
+      Cristal_Nordeste_14: -1452918283018141397
+      Cristal_Nordeste_15: 8915680733569764053
+      Cristal_Nordeste_16: 1662393830957743236
+      Cristal_Nordeste_17: -8294231703848819065
+      Cristal_Nordeste_18: 6372178691246911817
+      Cristal_Nordeste_19: -8654511049326925660
+      Cristal_Nordeste_2: 4976454256674179122
+      Cristal_Nordeste_20: 4495811457740732867
+      Cristal_Nordeste_21: 5642565821325626699
+      Cristal_Nordeste_22: 3441556177105854179
+      Cristal_Nordeste_23: 3717373182175650913
+      Cristal_Nordeste_24: 8982642651377572890
+      Cristal_Nordeste_25: 2948689785397661901
+      Cristal_Nordeste_26: 2158472670859030204
+      Cristal_Nordeste_27: 8138167823518262085
+      Cristal_Nordeste_28: -3722908201805568462
+      Cristal_Nordeste_29: 1929387044242063236
+      Cristal_Nordeste_3: 6121031035550715589
+      Cristal_Nordeste_30: 922021043806020262
+      Cristal_Nordeste_31: -896375263902406709
+      Cristal_Nordeste_32: -2376545476827696299
+      Cristal_Nordeste_33: 4406403533222273315
+      Cristal_Nordeste_34: 9200209021868911170
+      Cristal_Nordeste_35: -1215638861327132575
+      Cristal_Nordeste_36: -1739753923884011135
+      Cristal_Nordeste_37: 8812456835631977914
+      Cristal_Nordeste_38: -6295375326017781073
+      Cristal_Nordeste_39: 1256362890378643893
+      Cristal_Nordeste_4: -2453144523329515059
+      Cristal_Nordeste_40: -8454636287372343628
+      Cristal_Nordeste_41: -6822994031235874347
+      Cristal_Nordeste_42: -6076191678213214627
+      Cristal_Nordeste_43: 6409963443465302797
+      Cristal_Nordeste_5: 4159682448209597254
+      Cristal_Nordeste_6: 3128959061575312029
+      Cristal_Nordeste_7: -7219073225173825420
+      Cristal_Nordeste_8: 45475656923648160
+      Cristal_Nordeste_9: -8887091626067750279
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

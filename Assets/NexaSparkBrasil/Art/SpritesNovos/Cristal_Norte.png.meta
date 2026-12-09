@@ -1,0 +1,1274 @@
+fileFormatVersion: 2
+guid: 768154507f1dd994c8bff7f85fbd0da1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1314789154194740397
+    second: Cristal_Norte_0
+  - first:
+      213: 4281904940022820434
+    second: Cristal_Norte_1
+  - first:
+      213: 1196401676193545460
+    second: Cristal_Norte_2
+  - first:
+      213: 420257299653675508
+    second: Cristal_Norte_3
+  - first:
+      213: -9205500805549963176
+    second: Cristal_Norte_4
+  - first:
+      213: 4668237497281897138
+    second: Cristal_Norte_5
+  - first:
+      213: -7976505957265200797
+    second: Cristal_Norte_6
+  - first:
+      213: 2736483225974275465
+    second: Cristal_Norte_7
+  - first:
+      213: -8212145912373914533
+    second: Cristal_Norte_8
+  - first:
+      213: 1404303755724100173
+    second: Cristal_Norte_9
+  - first:
+      213: -5842774921402586691
+    second: Cristal_Norte_10
+  - first:
+      213: -6465975376747836922
+    second: Cristal_Norte_11
+  - first:
+      213: 799665455042732623
+    second: Cristal_Norte_12
+  - first:
+      213: -6859023589145417986
+    second: Cristal_Norte_13
+  - first:
+      213: -4551930715081345533
+    second: Cristal_Norte_14
+  - first:
+      213: -3656247398203692920
+    second: Cristal_Norte_15
+  - first:
+      213: -3326518544707922378
+    second: Cristal_Norte_16
+  - first:
+      213: 7648185184261793085
+    second: Cristal_Norte_17
+  - first:
+      213: 408048461943186678
+    second: Cristal_Norte_18
+  - first:
+      213: -4444322581336181385
+    second: Cristal_Norte_19
+  - first:
+      213: -7953418245353800827
+    second: Cristal_Norte_20
+  - first:
+      213: -7480965640543951933
+    second: Cristal_Norte_21
+  - first:
+      213: 7148145444495229758
+    second: Cristal_Norte_22
+  - first:
+      213: -7292137509564090166
+    second: Cristal_Norte_23
+  - first:
+      213: -5034367234724413388
+    second: Cristal_Norte_24
+  - first:
+      213: 3413511473208609462
+    second: Cristal_Norte_25
+  - first:
+      213: 7908546187957922663
+    second: Cristal_Norte_26
+  - first:
+      213: -6439891554606262048
+    second: Cristal_Norte_27
+  - first:
+      213: 8154625188846955005
+    second: Cristal_Norte_28
+  - first:
+      213: 7094259490981353191
+    second: Cristal_Norte_29
+  - first:
+      213: -3092925786438760511
+    second: Cristal_Norte_30
+  - first:
+      213: -1240692918980848098
+    second: Cristal_Norte_31
+  - first:
+      213: 167713048260143140
+    second: Cristal_Norte_32
+  - first:
+      213: -2176713865788406452
+    second: Cristal_Norte_33
+  - first:
+      213: -9106390021429140756
+    second: Cristal_Norte_34
+  - first:
+      213: 8613333784737009514
+    second: Cristal_Norte_35
+  - first:
+      213: 9215678929911913838
+    second: Cristal_Norte_36
+  - first:
+      213: -2742131943754714727
+    second: Cristal_Norte_37
+  - first:
+      213: 8401262341865057396
+    second: Cristal_Norte_38
+  - first:
+      213: 3595517734886355592
+    second: Cristal_Norte_39
+  - first:
+      213: 262543670894989910
+    second: Cristal_Norte_40
+  - first:
+      213: -5866446592044727078
+    second: Cristal_Norte_41
+  - first:
+      213: -5186463584005789450
+    second: Cristal_Norte_42
+  - first:
+      213: 2851704507899062766
+    second: Cristal_Norte_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cristal_Norte_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 520
+        height: 715
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35bafa5fa3ee0cde0800000000000000
+      internalID: -1314789154194740397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_1
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 655
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25eec004bd16c6b30800000000000000
+      internalID: 4281904940022820434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_2
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 679
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fcb2365cf87a9010800000000000000
+      internalID: 1196401676193545460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_3
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 691
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f94f1499cd05d500800000000000000
+      internalID: 420257299653675508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_4
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 691
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8584f994acd7f3080800000000000000
+      internalID: -9205500805549963176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_5
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 664
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b265a83549e8c040800000000000000
+      internalID: 4668237497281897138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_6
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 648
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369ab6cd712cd4190800000000000000
+      internalID: -7976505957265200797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_7
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 675
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98df20adef0f9f520800000000000000
+      internalID: 2736483225974275465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_8
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 673
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b54d6417dc8980e80800000000000000
+      internalID: -8212145912373914533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_9
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 673
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d429ea453d61d7310800000000000000
+      internalID: 1404303755724100173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_10
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 673
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9ec335a2b4aeea0800000000000000
+      internalID: -5842774921402586691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_11
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 675
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ac58e27ad3446a0800000000000000
+      internalID: -6465975376747836922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_12
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 608
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4229fa9e7bf81b00800000000000000
+      internalID: 799665455042732623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_13
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 629
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef666f6e26adfc0a0800000000000000
+      internalID: -6859023589145417986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_14
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 631
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 306f26db12b44d0c0800000000000000
+      internalID: -4551930715081345533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_15
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 584
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8886f1bec56624dc0800000000000000
+      internalID: -3656247398203692920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_16
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 540
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6365feb1205d5d1d0800000000000000
+      internalID: -3326518544707922378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_17
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 557
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35645c37efc32a60800000000000000
+      internalID: 7648185184261793085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_18
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 490
+        width: 41
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4a4490aeda9a500800000000000000
+      internalID: 408048461943186678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_19
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 431
+        width: 33
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775b538c8289252c0800000000000000
+      internalID: -4444322581336181385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_20
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 401
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58b739fae38cf9190800000000000000
+      internalID: -7953418245353800827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_21
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 304
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3a972c2654e2890800000000000000
+      internalID: -7480965640543951933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_22
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 297
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3307f5c860533360800000000000000
+      internalID: 7148145444495229758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_23
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 295
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac87129029f1dca90800000000000000
+      internalID: -7292137509564090166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_24
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 264
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430c2695ca5522ab0800000000000000
+      internalID: -5034367234724413388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_25
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 276
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bac15d699a3f5f20800000000000000
+      internalID: 3413511473208609462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_26
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 266
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b600f4bdcc0cd60800000000000000
+      internalID: 7908546187957922663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_27
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 218
+        width: 92
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8d7a740c8e0a6a0800000000000000
+      internalID: -6439891554606262048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_28
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 200
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df9eca9776c0b2170800000000000000
+      internalID: 8154625188846955005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_29
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 202
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e613688b6fd37260800000000000000
+      internalID: 7094259490981353191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_30
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 144
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c70cae5268b315d0800000000000000
+      internalID: -3092925786438760511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 14
+        width: 32
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16ddc81d5c28cee0800000000000000
+      internalID: -1240692918980848098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_32
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 31
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4286eb9f026d35200800000000000000
+      internalID: 167713048260143140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_33
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 46
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c45c3049542cac1e0800000000000000
+      internalID: -2176713865788406452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_34
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 27
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce2ed82f58a9f9180800000000000000
+      internalID: -9106390021429140756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_35
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 18
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fce1b1175b88770800000000000000
+      internalID: 8613333784737009514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_36
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 23
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d9375f82ba4ef70800000000000000
+      internalID: 9215678929911913838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_37
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 33
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 991bf3d868df1f9d0800000000000000
+      internalID: -2742131943754714727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_38
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 23
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47cabbf8697479470800000000000000
+      internalID: 8401262341865057396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_39
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 16
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 882b48b7458d5e130800000000000000
+      internalID: 3595517734886355592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_40
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 31
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65219b1e31eb4a300800000000000000
+      internalID: 262543670894989910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_41
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 31
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad48f5308e1369ea0800000000000000
+      internalID: -5866446592044727078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_42
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 19
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8e5d279daf508b0800000000000000
+      internalID: -5186463584005789450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Norte_43
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 0
+        width: 45
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee924b5142a439720800000000000000
+      internalID: 2851704507899062766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cristal_Norte_0: -1314789154194740397
+      Cristal_Norte_1: 4281904940022820434
+      Cristal_Norte_10: -5842774921402586691
+      Cristal_Norte_11: -6465975376747836922
+      Cristal_Norte_12: 799665455042732623
+      Cristal_Norte_13: -6859023589145417986
+      Cristal_Norte_14: -4551930715081345533
+      Cristal_Norte_15: -3656247398203692920
+      Cristal_Norte_16: -3326518544707922378
+      Cristal_Norte_17: 7648185184261793085
+      Cristal_Norte_18: 408048461943186678
+      Cristal_Norte_19: -4444322581336181385
+      Cristal_Norte_2: 1196401676193545460
+      Cristal_Norte_20: -7953418245353800827
+      Cristal_Norte_21: -7480965640543951933
+      Cristal_Norte_22: 7148145444495229758
+      Cristal_Norte_23: -7292137509564090166
+      Cristal_Norte_24: -5034367234724413388
+      Cristal_Norte_25: 3413511473208609462
+      Cristal_Norte_26: 7908546187957922663
+      Cristal_Norte_27: -6439891554606262048
+      Cristal_Norte_28: 8154625188846955005
+      Cristal_Norte_29: 7094259490981353191
+      Cristal_Norte_3: 420257299653675508
+      Cristal_Norte_30: -3092925786438760511
+      Cristal_Norte_31: -1240692918980848098
+      Cristal_Norte_32: 167713048260143140
+      Cristal_Norte_33: -2176713865788406452
+      Cristal_Norte_34: -9106390021429140756
+      Cristal_Norte_35: 8613333784737009514
+      Cristal_Norte_36: 9215678929911913838
+      Cristal_Norte_37: -2742131943754714727
+      Cristal_Norte_38: 8401262341865057396
+      Cristal_Norte_39: 3595517734886355592
+      Cristal_Norte_4: -9205500805549963176
+      Cristal_Norte_40: 262543670894989910
+      Cristal_Norte_41: -5866446592044727078
+      Cristal_Norte_42: -5186463584005789450
+      Cristal_Norte_43: 2851704507899062766
+      Cristal_Norte_5: 4668237497281897138
+      Cristal_Norte_6: -7976505957265200797
+      Cristal_Norte_7: 2736483225974275465
+      Cristal_Norte_8: -8212145912373914533
+      Cristal_Norte_9: 1404303755724100173
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

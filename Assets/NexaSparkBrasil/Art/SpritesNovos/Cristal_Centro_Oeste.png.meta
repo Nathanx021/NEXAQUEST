@@ -1,0 +1,1274 @@
+fileFormatVersion: 2
+guid: 74dfec71a1229cc4791e5af41d70d3fc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8470840351296096298
+    second: Cristal_Centro_Oeste_0
+  - first:
+      213: 6635555997459644826
+    second: Cristal_Centro_Oeste_1
+  - first:
+      213: -9077669267662014760
+    second: Cristal_Centro_Oeste_2
+  - first:
+      213: 147502642332838139
+    second: Cristal_Centro_Oeste_3
+  - first:
+      213: -1622288900613199409
+    second: Cristal_Centro_Oeste_4
+  - first:
+      213: 2580867791015291574
+    second: Cristal_Centro_Oeste_5
+  - first:
+      213: 2140261371537005246
+    second: Cristal_Centro_Oeste_6
+  - first:
+      213: 3105780769512956746
+    second: Cristal_Centro_Oeste_7
+  - first:
+      213: 2503165587832480570
+    second: Cristal_Centro_Oeste_8
+  - first:
+      213: 5859353338363487304
+    second: Cristal_Centro_Oeste_9
+  - first:
+      213: -2866352527767615608
+    second: Cristal_Centro_Oeste_10
+  - first:
+      213: -358350151170499488
+    second: Cristal_Centro_Oeste_11
+  - first:
+      213: 5719039036092973342
+    second: Cristal_Centro_Oeste_12
+  - first:
+      213: -4222985697257223305
+    second: Cristal_Centro_Oeste_13
+  - first:
+      213: 6633412374417434451
+    second: Cristal_Centro_Oeste_14
+  - first:
+      213: -2848936205045846909
+    second: Cristal_Centro_Oeste_15
+  - first:
+      213: 1227095927443956580
+    second: Cristal_Centro_Oeste_16
+  - first:
+      213: 4264211527367633236
+    second: Cristal_Centro_Oeste_17
+  - first:
+      213: 870699905810125672
+    second: Cristal_Centro_Oeste_18
+  - first:
+      213: 7704120506682856879
+    second: Cristal_Centro_Oeste_19
+  - first:
+      213: -5146710259022113140
+    second: Cristal_Centro_Oeste_20
+  - first:
+      213: -2294952042656430690
+    second: Cristal_Centro_Oeste_21
+  - first:
+      213: -129450646032548806
+    second: Cristal_Centro_Oeste_22
+  - first:
+      213: -796880270924868411
+    second: Cristal_Centro_Oeste_23
+  - first:
+      213: 3973045503982688825
+    second: Cristal_Centro_Oeste_24
+  - first:
+      213: -6766714915604368602
+    second: Cristal_Centro_Oeste_25
+  - first:
+      213: 817116744875668363
+    second: Cristal_Centro_Oeste_26
+  - first:
+      213: 6274699539950590570
+    second: Cristal_Centro_Oeste_27
+  - first:
+      213: 5487767796860546309
+    second: Cristal_Centro_Oeste_28
+  - first:
+      213: -7833532430298775122
+    second: Cristal_Centro_Oeste_29
+  - first:
+      213: 1743145377685686572
+    second: Cristal_Centro_Oeste_30
+  - first:
+      213: 2179102773503117970
+    second: Cristal_Centro_Oeste_31
+  - first:
+      213: 7345261159583752574
+    second: Cristal_Centro_Oeste_32
+  - first:
+      213: -3482197093544003539
+    second: Cristal_Centro_Oeste_33
+  - first:
+      213: -3085701025958929150
+    second: Cristal_Centro_Oeste_34
+  - first:
+      213: -4649274363997604214
+    second: Cristal_Centro_Oeste_35
+  - first:
+      213: -4262453090561253319
+    second: Cristal_Centro_Oeste_36
+  - first:
+      213: 257954430139649416
+    second: Cristal_Centro_Oeste_37
+  - first:
+      213: 8324491089511746614
+    second: Cristal_Centro_Oeste_38
+  - first:
+      213: -8988584326480313721
+    second: Cristal_Centro_Oeste_39
+  - first:
+      213: -2354680271808043589
+    second: Cristal_Centro_Oeste_40
+  - first:
+      213: -6538543973914394398
+    second: Cristal_Centro_Oeste_41
+  - first:
+      213: 7984115931390618481
+    second: Cristal_Centro_Oeste_42
+  - first:
+      213: 5273665562673306510
+    second: Cristal_Centro_Oeste_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 520
+        height: 715
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a288c084b687e8570800000000000000
+      internalID: 8470840351296096298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_1
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 655
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a918bc3e50b361c50800000000000000
+      internalID: 6635555997459644826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_2
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 679
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d6768885e3a50280800000000000000
+      internalID: -9077669267662014760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_3
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 691
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf82ea72fd80c0200800000000000000
+      internalID: 147502642332838139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_4
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 691
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc924e317d87c79e0800000000000000
+      internalID: -1622288900613199409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_5
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 664
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6baa6b7f49511d320800000000000000
+      internalID: 2580867791015291574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_6
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 648
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba14f8b06cb3bd10800000000000000
+      internalID: 2140261371537005246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_7
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 675
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a432f0d9723f91b20800000000000000
+      internalID: 3105780769512956746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_8
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 673
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a33acbcf6d70db220800000000000000
+      internalID: 2503165587832480570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_9
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 673
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844a7aa21da905150800000000000000
+      internalID: 5859353338363487304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_10
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 673
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8874e55009ba838d0800000000000000
+      internalID: -2866352527767615608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_11
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 675
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c5646af62e60bf0800000000000000
+      internalID: -358350151170499488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_12
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 608
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e110aead3bb1e5f40800000000000000
+      internalID: 5719039036092973342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_13
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 629
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b8d67f1e0f465c0800000000000000
+      internalID: -4222985697257223305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_14
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 631
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357e4d1c86d9e0c50800000000000000
+      internalID: 6633412374417434451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_15
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 584
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c2e76ad9b8678d0800000000000000
+      internalID: -2848936205045846909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_16
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 540
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46320ac9e35870110800000000000000
+      internalID: 1227095927443956580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_17
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 557
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459afd79ac58d2b30800000000000000
+      internalID: 4264211527367633236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_18
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 490
+        width: 41
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86357cf73f8551c00800000000000000
+      internalID: 870699905810125672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_19
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 431
+        width: 33
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa552ab58c88aea60800000000000000
+      internalID: 7704120506682856879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_20
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 401
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c86d021b9463398b0800000000000000
+      internalID: -5146710259022113140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_21
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 304
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9508e0c641b620e0800000000000000
+      internalID: -2294952042656430690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_22
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 297
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3cf843c259143ef0800000000000000
+      internalID: -129450646032548806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_23
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 295
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4910b9d99e0f4f0800000000000000
+      internalID: -796880270924868411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_24
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 264
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ad955f5d7132730800000000000000
+      internalID: 3973045503982688825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_25
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 276
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6237017c2acc712a0800000000000000
+      internalID: -6766714915604368602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_26
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 266
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b837656a95bf65b00800000000000000
+      internalID: 817116744875668363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_27
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 218
+        width: 92
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6adf0f9cf5341750800000000000000
+      internalID: 6274699539950590570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_28
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 200
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d63bd5cb7782c40800000000000000
+      internalID: 5487767796860546309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_29
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 202
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea10a8b22c3b94390800000000000000
+      internalID: -7833532430298775122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_30
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 144
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c29c1d44c75e03810800000000000000
+      internalID: 1743145377685686572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 14
+        width: 32
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ac8b75d6abd3e10800000000000000
+      internalID: 2179102773503117970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_32
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 31
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71a6779b1c9fe560800000000000000
+      internalID: 7345261159583752574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_33
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 46
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2879616130ccafc0800000000000000
+      internalID: -3482197093544003539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_34
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 27
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20dd8a004436d25d0800000000000000
+      internalID: -3085701025958929150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_35
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 18
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a86b79e49957a7fb0800000000000000
+      internalID: -4649274363997604214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_36
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 23
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 930a4516f79b8d4c0800000000000000
+      internalID: -4262453090561253319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_37
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 33
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d46b00030749300800000000000000
+      internalID: 257954430139649416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_38
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 23
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c80467a88868370800000000000000
+      internalID: 8324491089511746614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_39
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 16
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7824f7abd22224380800000000000000
+      internalID: -8988584326480313721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_40
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 31
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5e247b4ce725fd0800000000000000
+      internalID: -2354680271808043589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_41
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 31
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e0cf8ef5ec6245a0800000000000000
+      internalID: -6538543973914394398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_42
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 19
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b231053274dce60800000000000000
+      internalID: 7984115931390618481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cristal_Centro_Oeste_43
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 0
+        width: 45
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8b5a5f53e2df2940800000000000000
+      internalID: 5273665562673306510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cristal_Centro_Oeste_0: 8470840351296096298
+      Cristal_Centro_Oeste_1: 6635555997459644826
+      Cristal_Centro_Oeste_10: -2866352527767615608
+      Cristal_Centro_Oeste_11: -358350151170499488
+      Cristal_Centro_Oeste_12: 5719039036092973342
+      Cristal_Centro_Oeste_13: -4222985697257223305
+      Cristal_Centro_Oeste_14: 6633412374417434451
+      Cristal_Centro_Oeste_15: -2848936205045846909
+      Cristal_Centro_Oeste_16: 1227095927443956580
+      Cristal_Centro_Oeste_17: 4264211527367633236
+      Cristal_Centro_Oeste_18: 870699905810125672
+      Cristal_Centro_Oeste_19: 7704120506682856879
+      Cristal_Centro_Oeste_2: -9077669267662014760
+      Cristal_Centro_Oeste_20: -5146710259022113140
+      Cristal_Centro_Oeste_21: -2294952042656430690
+      Cristal_Centro_Oeste_22: -129450646032548806
+      Cristal_Centro_Oeste_23: -796880270924868411
+      Cristal_Centro_Oeste_24: 3973045503982688825
+      Cristal_Centro_Oeste_25: -6766714915604368602
+      Cristal_Centro_Oeste_26: 817116744875668363
+      Cristal_Centro_Oeste_27: 6274699539950590570
+      Cristal_Centro_Oeste_28: 5487767796860546309
+      Cristal_Centro_Oeste_29: -7833532430298775122
+      Cristal_Centro_Oeste_3: 147502642332838139
+      Cristal_Centro_Oeste_30: 1743145377685686572
+      Cristal_Centro_Oeste_31: 2179102773503117970
+      Cristal_Centro_Oeste_32: 7345261159583752574
+      Cristal_Centro_Oeste_33: -3482197093544003539
+      Cristal_Centro_Oeste_34: -3085701025958929150
+      Cristal_Centro_Oeste_35: -4649274363997604214
+      Cristal_Centro_Oeste_36: -4262453090561253319
+      Cristal_Centro_Oeste_37: 257954430139649416
+      Cristal_Centro_Oeste_38: 8324491089511746614
+      Cristal_Centro_Oeste_39: -8988584326480313721
+      Cristal_Centro_Oeste_4: -1622288900613199409
+      Cristal_Centro_Oeste_40: -2354680271808043589
+      Cristal_Centro_Oeste_41: -6538543973914394398
+      Cristal_Centro_Oeste_42: 7984115931390618481
+      Cristal_Centro_Oeste_43: 5273665562673306510
+      Cristal_Centro_Oeste_5: 2580867791015291574
+      Cristal_Centro_Oeste_6: 2140261371537005246
+      Cristal_Centro_Oeste_7: 3105780769512956746
+      Cristal_Centro_Oeste_8: 2503165587832480570
+      Cristal_Centro_Oeste_9: 5859353338363487304
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

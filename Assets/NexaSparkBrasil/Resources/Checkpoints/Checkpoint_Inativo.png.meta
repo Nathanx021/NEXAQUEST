@@ -1,0 +1,1534 @@
+fileFormatVersion: 2
+guid: 5c01476bfb2f32f40b33649c322c52ec
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8526844653627919211
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_0"
+  - first:
+      213: -7551131346459414091
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_1"
+  - first:
+      213: 2516296946386870815
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_2"
+  - first:
+      213: -4756723610097106993
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_3"
+  - first:
+      213: -7412910276866462095
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_4"
+  - first:
+      213: -4413062305259781961
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_5"
+  - first:
+      213: 4147165516780467786
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_6"
+  - first:
+      213: -92436680434262404
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_7"
+  - first:
+      213: 4802186757219326353
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_8"
+  - first:
+      213: 7518096107171174440
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_9"
+  - first:
+      213: -2467338007152347887
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_10"
+  - first:
+      213: 709471600490348740
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_11"
+  - first:
+      213: 2389571707922256161
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_12"
+  - first:
+      213: -3337898423776951642
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_13"
+  - first:
+      213: -3047366658310083458
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_14"
+  - first:
+      213: -8016969596989079591
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_15"
+  - first:
+      213: -2616384787101919318
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_16"
+  - first:
+      213: 4963991099078327246
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_17"
+  - first:
+      213: -7918883122063021177
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_18"
+  - first:
+      213: 497021929669154447
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_19"
+  - first:
+      213: -1513484911816713132
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_20"
+  - first:
+      213: 8373182396571839891
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_21"
+  - first:
+      213: 4791096611332232414
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_22"
+  - first:
+      213: 4276335236568599334
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_23"
+  - first:
+      213: 8607050687467464915
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_24"
+  - first:
+      213: 3066514932873411609
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_25"
+  - first:
+      213: 1843599705713374234
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_26"
+  - first:
+      213: 9011206036735340752
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_27"
+  - first:
+      213: -3377772791765429332
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_28"
+  - first:
+      213: -235358054873375523
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_29"
+  - first:
+      213: -6169112182541287399
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_30"
+  - first:
+      213: 1291009564657552377
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_31"
+  - first:
+      213: -5777291931931428691
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_32"
+  - first:
+      213: 473735141501993908
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_33"
+  - first:
+      213: 4946185457261613331
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_34"
+  - first:
+      213: -1452570512217471216
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_35"
+  - first:
+      213: 6529883701616475379
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_36"
+  - first:
+      213: 4331175749121865343
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_37"
+  - first:
+      213: -8472173884197418264
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_38"
+  - first:
+      213: -1853009913778457574
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_39"
+  - first:
+      213: 2326582838608844886
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_40"
+  - first:
+      213: -216441792879272245
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_41"
+  - first:
+      213: -952243378181100612
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_42"
+  - first:
+      213: -3610307892078073718
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_43"
+  - first:
+      213: 6279648636083496858
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_44"
+  - first:
+      213: 3424869301742454679
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_45"
+  - first:
+      213: -5784431320438792151
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_46"
+  - first:
+      213: 5095247305899162904
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_47"
+  - first:
+      213: 6480505049769735636
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_48"
+  - first:
+      213: -586816495265949216
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_49"
+  - first:
+      213: 3257652882991919538
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_50"
+  - first:
+      213: 2012142491422273902
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_51"
+  - first:
+      213: 8822799350729167328
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_52"
+  - first:
+      213: 4863253175754498629
+    second: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_53"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1295
+        height: 1172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 594b195f6ff8aa980800000000000000
+      internalID: -8526844653627919211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_1"
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1152
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b138f94c0ef43790800000000000000
+      internalID: -7551131346459414091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_2"
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 659
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f122ac6adbeabe220800000000000000
+      internalID: 2516296946386870815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_3"
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 652
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcfb27d2419bcfdb0800000000000000
+      internalID: -4756723610097106993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_4"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 577
+        width: 47
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e2883e06d002990800000000000000
+      internalID: -7412910276866462095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_5"
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 616
+        width: 11
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b0035bf637a1c2c0800000000000000
+      internalID: -4413062305259781961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_6"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 543
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a46f27c9011bd8930800000000000000
+      internalID: 4147165516780467786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_7"
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 564
+        width: 45
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7edf72345997bef0800000000000000
+      internalID: -92436680434262404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_8"
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 523
+        width: 71
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1999421a96bc4a240800000000000000
+      internalID: 4802186757219326353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_9"
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 514
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8285f2fa394a55860800000000000000
+      internalID: 7518096107171174440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_10"
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 515
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1153ddea72142cdd0800000000000000
+      internalID: -2467338007152347887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_11"
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 471
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0847569ac88d900800000000000000
+      internalID: 709471600490348740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_12"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 483
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1219700dec6792120800000000000000
+      internalID: 2389571707922256161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_13"
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 485
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2407a81176da1d0800000000000000
+      internalID: -3337898423776951642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_14"
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 491
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7cee0f7b2495b5d0800000000000000
+      internalID: -3047366658310083458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_15"
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 487
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dffb5490a00eb090800000000000000
+      internalID: -8016969596989079591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_16"
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 459
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa7dd09f5ebb0bbd0800000000000000
+      internalID: -2616384787101919318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_17"
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 452
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecbb3c0ba93a3e440800000000000000
+      internalID: 4963991099078327246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_18"
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 419
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78be89ba1c97a1290800000000000000
+      internalID: -7918883122063021177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_19"
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 303
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f86528bcfc6c5e600800000000000000
+      internalID: 497021929669154447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_20"
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 284
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c5042dd750ffae0800000000000000
+      internalID: -1513484911816713132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_21"
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 250
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39de733d605833470800000000000000
+      internalID: 8373182396571839891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_22"
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 218
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed41903dbf46d7240800000000000000
+      internalID: 4791096611332232414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_23"
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 216
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b482c9d38985b30800000000000000
+      internalID: 4276335236568599334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_24"
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 120
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8a7468ff2627770800000000000000
+      internalID: 8607050687467464915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_25"
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 104
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91cb95895137e8a20800000000000000
+      internalID: 3066514932873411609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_26"
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 80
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a147f0f1a28c59910800000000000000
+      internalID: 1843599705713374234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_27"
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 66
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d03771a52c3e0d70800000000000000
+      internalID: 9011206036735340752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_28"
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 72
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca397d6ca8dbf11d0800000000000000
+      internalID: -3377772791765429332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_29"
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 15
+        width: 77
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddcde389817dbbcf0800000000000000
+      internalID: -235358054873375523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_30"
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 62
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9108714c729e26aa0800000000000000
+      internalID: -6169112182541287399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_31"
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 62
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb8b07eb569ae110800000000000000
+      internalID: 1291009564657552377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_32"
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 29
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da83f79e89fe2dfa0800000000000000
+      internalID: -5777291931931428691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_33"
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 29
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b388dae99b039600800000000000000
+      internalID: 473735141501993908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_34"
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 64
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3111845a77164a440800000000000000
+      internalID: 4946185457261613331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_35"
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 64
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0170210b0de67dbe0800000000000000
+      internalID: -1452570512217471216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_36"
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 51
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc767b31aece9a50800000000000000
+      internalID: 6529883701616475379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_37"
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 11
+        width: 43
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76f132756d6b1c30800000000000000
+      internalID: 4331175749121865343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_38"
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 13
+        width: 35
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea42156dbacc6a80800000000000000
+      internalID: -8472173884197418264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_39"
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 48
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1435f31d49c846e0800000000000000
+      internalID: -1853009913778457574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_40"
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 48
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658dcc3d3cea94020800000000000000
+      internalID: 2326582838608844886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_41"
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 48
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bced1ec065b0ffcf0800000000000000
+      internalID: -216441792879272245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_42"
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 48
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbb2cc751b3f8c2f0800000000000000
+      internalID: -952243378181100612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_43"
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 25
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a88a5e2b91c95edc0800000000000000
+      internalID: -3610307892078073718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_44"
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 33
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a97e50cd92bc52750800000000000000
+      internalID: 6279648636083496858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_45"
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 22
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797cf74fb74978f20800000000000000
+      internalID: 3424869301742454679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_46"
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 21
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9202a9d7c5299bfa0800000000000000
+      internalID: -5784431320438792151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_47"
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 34
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81db2eecd64f5b640800000000000000
+      internalID: 5095247305899162904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_48"
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 15
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d576a0f1016fe950800000000000000
+      internalID: 6480505049769735636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_49"
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 15
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e95553b1853bd7f0800000000000000
+      internalID: -586816495265949216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_50"
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 15
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b1b24c8902853d20800000000000000
+      internalID: 3257652882991919538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_51"
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 15
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61b1b66fe09ceb10800000000000000
+      internalID: 2012142491422273902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_52"
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 17
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e152c8a341e07a70800000000000000
+      internalID: 8822799350729167328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_53"
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 7
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54223a92ffebd7340800000000000000
+      internalID: 4863253175754498629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_0": -8526844653627919211
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_1": -7551131346459414091
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_10": -2467338007152347887
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_11": 709471600490348740
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_12": 2389571707922256161
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_13": -3337898423776951642
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_14": -3047366658310083458
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_15": -8016969596989079591
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_16": -2616384787101919318
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_17": 4963991099078327246
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_18": -7918883122063021177
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_19": 497021929669154447
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_2": 2516296946386870815
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_20": -1513484911816713132
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_21": 8373182396571839891
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_22": 4791096611332232414
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_23": 4276335236568599334
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_24": 8607050687467464915
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_25": 3066514932873411609
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_26": 1843599705713374234
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_27": 9011206036735340752
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_28": -3377772791765429332
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_29": -235358054873375523
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_3": -4756723610097106993
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_30": -6169112182541287399
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_31": 1291009564657552377
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_32": -5777291931931428691
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_33": 473735141501993908
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_34": 4946185457261613331
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_35": -1452570512217471216
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_36": 6529883701616475379
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_37": 4331175749121865343
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_38": -8472173884197418264
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_39": -1853009913778457574
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_4": -7412910276866462095
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_40": 2326582838608844886
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_41": -216441792879272245
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_42": -952243378181100612
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_43": -3610307892078073718
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_44": 6279648636083496858
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_45": 3424869301742454679
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_46": -5784431320438792151
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_47": 5095247305899162904
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_48": 6480505049769735636
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_49": -586816495265949216
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_5": -4413062305259781961
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_50": 3257652882991919538
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_51": 2012142491422273902
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_52": 8822799350729167328
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_53": 4863253175754498629
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_6": 4147165516780467786
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_7": -92436680434262404
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_8": 4802186757219326353
+      "Checkpoint Futurista com Vegeta\xE7\xE3o Tropical-1_9": 7518096107171174440
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
